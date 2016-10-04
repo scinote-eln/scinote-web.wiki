@@ -9,7 +9,3 @@ This wiki is the main source of documentation for developers working with (or co
 * [Contributing & Collaboration](contributing-&-collaboration)
 * [Technical Specifications](technical-specifications)
 * [Contact & Questions](contact-&-questions)
-
-## Questions or need help?
-
-Check out our [Contact us](http://scinote.net/about-us/) page for different ways of getting in touch.
