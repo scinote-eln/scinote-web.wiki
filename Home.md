@@ -5,7 +5,7 @@ This wiki is the main source of documentation for developers working with (or co
 ## Quick navigation
 
 * [About sciNote](about-scinote)
+* [Technical Specifications](technical-specifications)
 * [Setup Guide](setup-guide)
 * [Contributing & Collaboration](contributing-&-collaboration)
-* [Technical Specifications](technical-specifications)
 * [Contact & Questions](contact-&-questions)
