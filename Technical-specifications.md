@@ -1,6 +1,6 @@
 **Back-end technology**: [Ruby on Rails](http://rubyonrails.org/) 4.2.3
 
-**Front-end technologies**: [jQuery](https://jquery.com/), [Sass](http://sass-lang.com/), [Bootstrap](http://getbootstrap.com/) 3
+**Front-end technologies**: [jQuery](https://jquery.com/), [Bootstrap](http://getbootstrap.com/) 3 with [Sass](http://sass-lang.com/) 3.3.5
 
 **Database service**: [PostgreSQL](https://www.postgresql.org/) 9.4
 
