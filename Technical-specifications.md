@@ -8,6 +8,6 @@
 
 **Source code**: [GitHub](https://github.com/)
 
-**Servers hosting**: [Heroku](https://www.heroku.com/) (for server) and [Amazon Web Services (AWS)](https://aws.amazon.com/) (for uploaded files; can be switched to save them locally on the server)
+**Servers hosting**: [Heroku](https://www.heroku.com/) (for server) and [Amazon S3](https://aws.amazon.com/s3/) (for uploaded files; can be switched to save them locally on the server)
 
 **Software license**: [Mozilla Public License version 2.0](https://www.mozilla.org/en-US/MPL/2.0/) (Free and Open Source license)
