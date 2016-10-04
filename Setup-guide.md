@@ -181,3 +181,10 @@ For deployment of sciNote onto Heroku, additional environmental variables need t
 ## Testing
 
 In current version, only *model* tests are implemented for sciNote. To execute them, call `rake test:models`.
+
+## Development environment
+
+sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using various Atom's plugins, we guarantee code consistency throughout the application. The code styling rules and violations are included in the repository, and can be read by Atom's plugins. They're also binded with [Hound](https://houndci.com/), which posts comments on style violations in GitHub pull requests, allowing the team to better review and maintain a clean codebase. We suggest using _Atom_, as plugins used aren't guaranteed to exist/work for other text editors!
+
+### Atom plugins
+
