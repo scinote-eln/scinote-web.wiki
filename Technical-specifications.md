@@ -10,4 +10,4 @@
 
 **Servers hosting**: [Heroku](https://www.heroku.com/) (for server) and [Amazon S3](https://aws.amazon.com/s3/) (for uploaded files; can be switched to save them locally on the server)
 
-**Software license**: [Mozilla Public License version 2.0](LICENSE.txt) (Free and Open Source license), [LICENSE-3RD-PARTY.txt](LICENSE-3RD-PARTY.txt) (Third party licenses)
+**Software license**: [Mozilla Public License version 2.0](LICENSE.txt) (Free and Open Source License), [LICENSE-3RD-PARTY.txt](LICENSE-3RD-PARTY.txt) (Third Party Licenses)
