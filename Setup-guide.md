@@ -184,7 +184,22 @@ In current version, only *model* tests are implemented for sciNote. To execute t
 
 ## Development environment
 
-sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using various Atom's plugins, we guarantee code consistency throughout the application. The code styling rules and violations are included in the repository, and can be read by Atom's plugins. They're also binded with [Hound](https://houndci.com/), which posts comments on style violations in GitHub pull requests, allowing the team to better review and maintain a clean codebase. We suggest using _Atom_, as plugins used aren't guaranteed to exist/work for other text editors!
+sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using various _Atom_'s packages and their plugins, we guarantee code validation and styling consistency throughout the application. The code styling rules are included in the repository, and can be read by Atom's packages. They're also bound with [Hound](https://houndci.com/), which posts comments on style violations in [GitHub](https://github.com/) pull requests, allowing the team to better review and maintain a clean codebase. We suggest using _Atom_, as packages (plugins) used aren't guaranteed to exist and/or work for other text editors!
 
-### Atom plugins
+### Atom packages and their plugins
 
+* [https://atom.io/packages/linter](linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings
+* [linter-rubocop](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide
+* [linter-eslint](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax
+* [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax
+* [linter-erb](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking. NOTE: when using block of code with _ERB_ methods, this linter plugin falsly reports error if the statement part doesn't have additional parameters in one line, e.g. this is OK:<br><br>
+`<%= link_to(new_project_experiment_url(@project), remote: true, type: "button") do %>`<br>
+`  html-code-here`<br>
+`<% end %>`<br><br>
+but this is not (you'll get _"unexpected ')'"_ error and another one for an extra `<% end %>` belonging to this `link_to`):<br><br>
+`<%= link_to(new_project_experiment_url(@project),`<br>
+`           remote: true, type: "button") do %>`<br>
+`  html-code-here`<br>
+`<% end %>`<br><br>
+so just ignore this error.
+* [atom-beautify](https://atom.io/packages/atom-beautify) - beautifies HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, Coldfusion, SQL, and more. We only use it only for _ERB_ files (styling is performed on save), because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation.
