@@ -1,3 +1,1 @@
-## Questions or need help?
-
-Check out our Contact us page for different ways of getting in touch.
+Check out our [Contact us](http://scinote.net/about-us/) page for different ways of getting in touch.
