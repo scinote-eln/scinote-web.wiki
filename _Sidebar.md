@@ -1,6 +1,6 @@
 [Home](home)
 * [About sciNote](about-scinote)
+* [Technical Specifications](technical-specifications)
 * [Setup Guide](setup-guide)
 * [Contributing & Collaboration](contributing-&-collaboration)
-* [Technical Specifications](technical-specifications)
 * [Contact & Questions](contact-&-questions)
