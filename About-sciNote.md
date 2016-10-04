@@ -46,6 +46,10 @@ Whether you want to export only a few results for a meeting or create a full pro
 
 sciNote has a powerful keyword search function, that searches through all of your projects, including content of the attached files.
 
-### Tutorial for an easy sciNote use
+## Tutorial for an easy sciNote use
 
 Watch a short video tutorials that takes you step by step through sciNote features and demonstrates how sciNote works: http://scinote.net/product/tutorials/.
+
+## More information
+
+For more informations please visit [sciNote website](http://scinote.net/).
