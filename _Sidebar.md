@@ -2,5 +2,6 @@
 * [About sciNote](about-scinote)
 * [Technical Specifications](technical-specifications)
 * [Setup Guide](setup-guide)
+* * [Build & Run](technical-specifications#Build & Run)
 * [Contributing & Collaboration](contributing-&-collaboration)
 * [Contact & Questions](contact-&-questions)
