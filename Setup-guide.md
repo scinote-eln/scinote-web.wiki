@@ -202,4 +202,4 @@ but this is not (you'll get _"unexpected ')'"_ error and another one for an extr
 `  html-code-here`<br>
 `<% end %>`<br><br>
 so just ignore this error.
-* [atom-beautify](https://atom.io/packages/atom-beautify) - beautifies HTML, CSS, JavaScript, PHP, Python, Ruby, Java, C, C++, C#, Objective-C, CoffeeScript, TypeScript, Coldfusion, SQL, and more. We only use it only for _ERB_ files (styling is performed on save), because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation.
+* [atom-beautify](https://atom.io/packages/atom-beautify) - beautifies _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files (styling is performed on save), because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation.
