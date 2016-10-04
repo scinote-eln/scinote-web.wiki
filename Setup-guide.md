@@ -188,7 +188,7 @@ sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using v
 
 ### Atom packages and their plugins
 
-* [https://atom.io/packages/linter](linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings
+* [linter](https://atom.io/packages/linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings
 * [linter-rubocop](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide
 * [linter-eslint](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax
 * [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax
