@@ -2,6 +2,10 @@
 
 sciNote is an open source electronic lab notebook (ELN) specifically designed for life science students, researchers, laboratory managers and group leaders. It helps scientists to manage and organize their scientific data. sciNote can run on a cloud or be installed on a local server or computer. Every change within sciNote is timestamped, therefore all user activity can be seen and all data entries can be traceable. Users can upload different types of files such as .txt, .xls, .jpeg, .pdf, etc. and can easily make changes to them. All data is automatically backed up in sciNote and can be downloaded at anytime from anywhere. Since sciNote is compatible with smartphone and tablet, it can be used from anywhere and being on a cloud makes it a perfect tool for collaboration. sciNote users can choose freely who they want to assign to individual projects and which experiments or specific data they want to share with fellow colleagues. It is suitable for laboratories of any size, since it offers an unlimited number of users.
 
+![featured in  image](https://ksr-ugc.imgix.net/assets/005/085/008/e67e9aadaf2bca81a21f932f8c1e313e_original.png?w=680&fit=max&v=1450288291&auto=format&lossless=true&s=3de84d2bbab4b3cd595cdc383bca3ff5)
+
+![key features image](https://ksr-ugc.imgix.net/assets/004/966/446/6053f467d4852c385af647d68655710f_original.png?w=680&fit=max&v=1448307353&auto=format&lossless=true&s=5ecda27dc8212717a95089c2c28bec9c)
+
 ## How it works
 
 sciNote is designed to be very intuitive so you can start using it immediately. It runs as a cloud application or you can install it locally. There is no limitation for the number of users so it is suitable for labs of any size. Everything you change in sciNote is time stamped, so full traceability is guaranteed. Here is how the main parts of the sciNote work:
