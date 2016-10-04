@@ -1,6 +1,6 @@
 Welcome to the **sciNote** - open source scientific notebook.
 
-This wiki is the main source of documentation for developers working with (or contributing to) the sciNote project. If this is your first time hearing about sciNote, we recommend starting with the [sciNote website](http://scinote.net/).
+This wiki is the main source of documentation for **developers** working with (or contributing to) the sciNote project. If this is your first time hearing about sciNote, we recommend starting with the [sciNote website](http://scinote.net/).
 
 ## Quick navigation
 
