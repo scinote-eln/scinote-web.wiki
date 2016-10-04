@@ -8,6 +8,7 @@ This wiki is the main source of documentation for developers working with (or co
 * [Setup Guide](setup-guide)
 * [Contributing & Collaboration](contributing-and-collaboration)
 * [Technical Specifications](technical-specifications)
+* [Contact & Questions](contact-and-questions)
 
 ## Questions or need help?
 
