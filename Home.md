@@ -1,4 +1,4 @@
-![sciNote logo](http://scinote.net/wp-content/uploads/2015/10/logo_sciNote_final.png)
+![sciNote logo](http://scinote.net/wp-content/uploads/2015/10/logo_sciNote_final.png)<br><br><br>
 
 Welcome to the **sciNote** - open source electronic lab notebook ([ELN](https://en.wikipedia.org/wiki/Electronic_lab_notebook)), developed and maintained by BioSistemika USA, LLC.
 
