@@ -4,11 +4,10 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick navigation
 
-* About sciNote
-* Project & Community
-* Setup Guide
-* Technical Documentation
-[Link Text](asdad)
+* [About sciNote](about)
+* [Project & Community](project-and-community)
+* [Setup Guide](setup-guide)
+* [Technical Documentation](technical-documentation)
 
 ## Questions or need help?
 
