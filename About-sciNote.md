@@ -5,6 +5,7 @@ sciNote is an open source electronic lab notebook (ELN) specifically designed fo
 ![featured in title image](https://ksr-ugc.imgix.net/assets/005/019/224/70647bab6b41980e2a82b6e65798e166_original.png?w=680&fit=max&v=1449132795&auto=format&lossless=true&s=072888a0a43211cddae24c6dd975bc45)
 ![featured in  image](https://ksr-ugc.imgix.net/assets/005/085/008/e67e9aadaf2bca81a21f932f8c1e313e_original.png?w=680&fit=max&v=1450288291&auto=format&lossless=true&s=3de84d2bbab4b3cd595cdc383bca3ff5)
 
+![key features title image](https://ksr-ugc.imgix.net/assets/004/903/903/dfe91a2afa4543f1c2e38961780f39dc_original.png?w=680&fit=max&v=1447419757&auto=format&lossless=true&s=87147cf4cf02f2df11c941d7e284f8eb)
 ![key features image](https://ksr-ugc.imgix.net/assets/004/966/446/6053f467d4852c385af647d68655710f_original.png?w=680&fit=max&v=1448307353&auto=format&lossless=true&s=5ecda27dc8212717a95089c2c28bec9c)
 
 ## How it works
