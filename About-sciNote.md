@@ -1,5 +1,3 @@
-# About sciNote
-
 ## How it works
 
 sciNote is designed to be very intuitive so you can start using it immediately. It runs as a cloud application or you can install it locally. There is no limitation for the number of users so it is suitable for labs of any size. Everything you change in sciNote is time stamped, so full traceability is guaranteed. Here is how the main parts of the sciNote work:
