@@ -1,4 +1,4 @@
-[Home](index)
+[Home](home)
 * [About sciNote](about-scinote)
 * [Setup Guide](setup-guide)
 * [Contributing & Collaboration](contributing-&-collaboration)
