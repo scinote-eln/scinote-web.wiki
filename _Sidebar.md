@@ -3,5 +3,6 @@
 * [Technical Specifications](technical-specifications)
 * [Setup Guide](setup-guide)
 * * [Build & Run](setup-guide#Build & Run)
+* * [Build & Run](setup-guide#environmental-variables)
 * [Contributing & Collaboration](contributing-&-collaboration)
 * [Contact & Questions](contact-&-questions)
