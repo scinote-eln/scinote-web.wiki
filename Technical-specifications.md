@@ -1,4 +1,4 @@
-**Back-end technology**: [Ruby on Rails](http://rubyonrails.org/) 4.2.3
+**Back-end technology**: [Ruby on Rails](http://rubyonrails.org/) 4.2.3 with [ERB](https://en.wikipedia.org/wiki/ERuby)
 
 **Front-end technologies**: [jQuery](https://jquery.com/), [Bootstrap](http://getbootstrap.com/) 3 with [Sass](http://sass-lang.com/) 3.3.5
 
