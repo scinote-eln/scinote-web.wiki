@@ -194,7 +194,7 @@ sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using v
 * [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax.
 * [linter-erb](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking.<br>
 * [atom-beautify](https://atom.io/packages/atom-beautify) - styles the code of _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files, because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation. After installation, inside _Atom_ go to this package's settings and check _Beautify On Save_ for _ERB_.<br>
-**NOTE**: when using block of code with _ERB_ methods, _linter-eslint_ linter plugin falsly reports error if the statement part doesn't have additional parameters in one line, e.g. this is OK:<br><br>
+**NOTE**: when using block of code with _ERB_ methods, _linter-eslint_ linter plugin falsly reports error if the statement part doesn't have additional parameters (if any) in one line, e.g. this is OK:<br><br>
 `<%= link_to(new_project_experiment_url(@project), remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
