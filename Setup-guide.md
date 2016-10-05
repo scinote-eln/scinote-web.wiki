@@ -203,4 +203,4 @@ but this is not:<br><br>
 `           remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
-so you'll get _"unexpected end-of-input, expecting ')'"_ at the last (blank) line of the file. So just ignore this error! Also check if the file was formatted correctly, because things like `< / div>` won't get corrected by itself to `</div>`, and hence the whole file won't be formatted correctly, until you correct these kind of things manually.
+so you'll get some errors. What you do is double save (save file again), and you'll only get _"unexpected end-of-input, expecting ')'"_ error at the last (blank) line of the file. Just ignore this error! Also check if the file was formatted correctly, because things like `< / div>` won't get corrected by itself to `</div>`, and hence the whole file won't be formatted correctly, until you correct these kind of things manually.
