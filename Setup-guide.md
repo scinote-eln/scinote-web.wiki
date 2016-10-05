@@ -197,10 +197,10 @@ sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using v
 `<%= link_to(new_project_experiment_url(@project), remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
-but this is not (you'll get _"unexpected ')'"_ error and another one for an extra `<% end %>` belonging to this `link_to`):<br><br>
+but this is not:<br><br>
 `<%= link_to(new_project_experiment_url(@project),`<br>
 `           remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
-so just ignore this error.
+so you'll get _"unexpected ')'"_ error on the `... do %> line`, _"unexpected keyword_end, expecting ')'"_ at second occurrence of `<% end %>` from there, and _"unexpected end-of-input, expecting ')'"_ at the last line of the file. So just ignore these errors!
 * [atom-beautify](https://atom.io/packages/atom-beautify) - beautifies _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files (styling is performed on save), because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation.
