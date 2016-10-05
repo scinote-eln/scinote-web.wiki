@@ -193,7 +193,8 @@ sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using v
 * [linter-eslint](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax. You also need to install [eslint-config-google](https://github.com/google/eslint-config-google) - _ESLint_ shareable config file for the Google coding style, on which our coding style is based.
 * [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax.
 * [linter-erb](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking.<br>
-**NOTE**: when using block of code with _ERB_ methods, this linter plugin falsly reports error if the statement part doesn't have additional parameters in one line, e.g. this is OK:<br><br>
+* [atom-beautify](https://atom.io/packages/atom-beautify) - styles the code of _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files, because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation. After installation, inside _Atom_ go to this package's settings and check _Beautify On Save_ for _ERB_.<br>
+**NOTE**: when using block of code with _ERB_ methods, _linter-eslint_ linter plugin falsly reports error if the statement part doesn't have additional parameters in one line, e.g. this is OK:<br><br>
 `<%= link_to(new_project_experiment_url(@project), remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
@@ -202,5 +203,4 @@ but this is not:<br><br>
 `           remote: true, type: "button") do %>`<br>
 `  html-code-here`<br>
 `<% end %>`<br><br>
-so you'll get _"unexpected ')'"_ error on the `... do %> line`, _"unexpected keyword_end, expecting ')'"_ at second occurrence of `<% end %>` from there, and _"unexpected end-of-input, expecting ')'"_ at the last line of the file. So just ignore these errors!
-* [atom-beautify](https://atom.io/packages/atom-beautify) - beautifies _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files (styling is performed on save), because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation.
+so you'll get _"unexpected end-of-input, expecting ')'"_ at the last (blank) line of the file. So just ignore this error! Also check if the file was formatted correctly, because things like `< / div>` won't get corrected by itself to `</div>`, and hence the whole file won't be formatted correctly, until you correct these kind of things manually.
