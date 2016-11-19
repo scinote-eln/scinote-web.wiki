@@ -4,7 +4,6 @@
  * [How it works](about-scinote#how-it-works)
  * [Tutorials](about-scinote#tutorials)
  * [More information](about-scinote#more-information)
-* [Technical Specifications](technical-specifications)
 * [Setup Guide](setup-guide)
  * [Build & run](setup-guide#build-&-run)
  * [Environmental variables](setup-guide#environmental-variables)
