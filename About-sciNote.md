@@ -1,6 +1,6 @@
 ## What is sciNote
 
-sciNote is an open source electronic lab notebook (ELN) specifically designed for life science students, researchers, laboratory managers and group leaders. It helps scientists to manage and organize their scientific data. sciNote can run on a cloud or be installed on a local server or computer. Every change within sciNote is timestamped, therefore all user activity can be seen and all data entries can be traceable. Users can upload different types of files such as .txt, .xls, .jpeg, .pdf, etc. and can easily make changes to them. All data is automatically backed up in sciNote and can be downloaded at anytime from anywhere. Since sciNote is compatible with smartphone and tablet, it can be used from anywhere and being on a cloud makes it a perfect tool for collaboration. sciNote users can choose freely who they want to assign to individual projects and which experiments or specific data they want to share with fellow colleagues. It is suitable for laboratories of any size, since it offers an unlimited number of users.
+sciNote is an open source electronic lab notebook (ELN) specifically designed for life science students, researchers, laboratory managers and group leaders. It helps scientists to manage and organize their scientific data. sciNote can run on a cloud or be installed on a local server or computer. Every change within sciNote is timestamped, therefore all user activity can be seen and all data entries can be traceable. Users can upload different types of files such as `.txt`, `.xls`, `.jpeg`, `.pdf`, etc. and can easily make changes to them. All data is automatically backed up in sciNote and can be downloaded at anytime from anywhere. Since sciNote is compatible with smartphone and tablet, it can be used from anywhere and being on a cloud makes it a perfect tool for collaboration. sciNote users can choose freely who they want to assign to individual projects and which experiments or specific data they want to share with fellow colleagues. It is suitable for laboratories of any size, since it offers an unlimited number of users.
 
 ![featured in title image](https://ksr-ugc.imgix.net/assets/005/019/224/70647bab6b41980e2a82b6e65798e166_original.png?w=680&fit=max&v=1449132795&auto=format&lossless=true&s=072888a0a43211cddae24c6dd975bc45)
 ![featured in  image](https://ksr-ugc.imgix.net/assets/005/085/008/e67e9aadaf2bca81a21f932f8c1e313e_original.png?w=680&fit=max&v=1450288291&auto=format&lossless=true&s=3de84d2bbab4b3cd595cdc383bca3ff5)
@@ -32,7 +32,7 @@ In a module you can create steps of a protocol. You can upload files, write your
 
 ### Results
 
-In the Results tab you can write down your observations, create and edit tables and upload any file such as .txt, .xls, .pdf, .jpeg, OpenDocument etc.
+In the Results tab you can write down your observations, create and edit tables and upload any file such as `.txt`, `.xls`, `.pdf`, `.jpeg`, OpenDocument etc.
 
 ![results image](https://ksr-ugc.imgix.net/assets/004/890/314/1949c431a958806d4b15f4aaa5595f15_original.png?w=680&fit=max&v=1447270472&auto=format&lossless=true&s=11744d23326ecd54b019c17efbffc008)
 
@@ -48,7 +48,7 @@ sciNote has a powerful keyword search function, that searches through all of you
 
 ## Tutorials
 
-Watch a short video tutorials that takes you step by step through sciNote features and demonstrates how sciNote works: http://scinote.net/product/tutorials/.
+Watch short video tutorials that take you step by step through sciNote features and demonstrate how sciNote works: http://scinote.net/product/tutorials/.
 
 ## More information
 
