@@ -11,7 +11,6 @@
  * [Mailer](setup-guide#mailer)
  * [Deploy onto Heroku](setup-guide#deploy-onto-heroku)
  * [Testing](setup-guide#testing)
- * [Development environment](setup-guide#development-environment)
 * [Contributing & Collaboration](contributing-&-collaboration)
  * [Issue Reporting](contributing-&-collaboration#issue-reporting)
  * [Pull Requests](contributing-&-collaboration#pull-requests)
