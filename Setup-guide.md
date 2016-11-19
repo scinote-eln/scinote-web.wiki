@@ -176,7 +176,7 @@ Or create new heroku application by executing following command.
 heroku create
 ```
 
-Add additional heroku buildpacks in the same order as specified in [.buildpacks](.buildpacks):
+Add additional heroku buildpacks in the same order as specified in [.buildpacks](https://github.com/biosistemika/scinote-web/blob/master/.buildpacks):
 
 ```
 heroku buildpacks:add --index <i> <buildpack>
@@ -196,7 +196,6 @@ For deployment of sciNote onto Heroku, additional environmental variables need t
 
 | Variable                 | Mandatory | Description                                                                                |
 |--------------------------|-----------|--------------------------------------------------------------------------------------------|
-| SKYLIGHT_AUTHENTICATION  | No        | The API key for [Skylight](https://www.skylight.io/) code profiler, if choosing to use it. |
 | LANG                     | Yes       | The default localization language (e.g. `en_US.UTF-8`).                                    |
 | RAILS_ENV                | Yes       | Rails environment: `production`, `test` or `development`.                                  |
 | RACK_ENV                 | Yes       | Rack environment: `production`, `test` or `development`.                                   |
