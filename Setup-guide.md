@@ -39,6 +39,20 @@ The following are minimal steps needed to start sciNote in development environme
 6. Follow the [Quick Start Guide](#user-content-quick-start) above.
 7. When opening sciNote in browser, instead of navigating to `localhost:3000`, navigate to `<docker-machine-ip>:3000` (you can get the docker machine IP by running command `docker-machine ip default`).
 
+**Windows XP, Vista, 7, 8**
+
+There is currently no good way to deploy sciNote onto older Windows operating systems. You can run sciNote inside [Docker Machine](https://docs.docker.com/machine/overview/) - the trouble is that Docker Machine is basically a lightweight Linux [VirtualBox](www.virtualbox.org) VM inside which Docker runs, and is very slow (due to nested virtualization), as well as having problems with file system mounting.
+
+**Windows 10**
+
+On Windows 10, you can use [Docker for Windows](https://docs.docker.com/docker-for-windows/) - this will install Docker inside a Hyper-V container, which is much faster than Docker Machine. We still suggest to ramp-up the VM's memory to at least 4GB though (right click Docker icon in Windows taskbar -> `Settings...` -> `Advanced`).
+
+1. Install latest version of [Docker for Windows](https://docs.docker.com/docker-for-windows/).
+2. Check version of docker-compose by running `docker-compose -v` from command prompt. It needs to be at least version `1.9.0` for sciNote docker-compose scripts to work. If you have an older version of docker-compose, download newer version for Windows from [releases repository](https://github.com/docker/compose/releases), and overwrite the `.exe` file of current docker-compose (it should be located in `<docker-install-dir>/Docker/resources/bin` directory).
+3. Follow the [Quick Start Guide](#user-content-quick-start) above.
+
+> **Important!** As of right now, sciNote does not provide any Windows `make` script (Linux `make` command will not work on Windows), therefore you need to call docker-compose commands directly. See [Makefile](https://github.com/biosistemika/scinote-web/blob/master/Makefile) to inspect which docker-compose calls `make` commands execute.
+
 ### Docker structure
 
 The main sciNote application runs in a Docker container called `web`. The database runs in a separate container, called `db`. This database container makes use of a special, persistent container called `dbdata`.
