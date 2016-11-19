@@ -14,4 +14,5 @@
 * [Contributing & Collaboration](contributing-&-collaboration)
  * [Issue Reporting](contributing-&-collaboration#issue-reporting)
  * [Pull Requests](contributing-&-collaboration#pull-requests)
+ * [Code style](contributing-&-collaboration#code-style)
 * [Contact & Questions](contact-&-questions)
