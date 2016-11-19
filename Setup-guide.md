@@ -210,20 +210,3 @@ For deployment of sciNote onto Heroku, additional environmental variables need t
 ## Testing
 
 In current version, only *model* tests are implemented for sciNote. To execute them, call `rake test:models`.
-
-## Development environment
-
-sciNote team uses [Atom](https://atom.io/) text editor for code writing. Using various _Atom_'s packages and their plugins, we guarantee code validation and styling consistency throughout the application. The code styling rules are included in the repository, and can be read by Atom's packages. They're also bound with [Hound](https://houndci.com/), which posts comments on code and style violations in [GitHub](https://github.com/) pull requests, allowing the team to better review and maintain a clean codebase. All Hound violations must be resolved before a pull request can be accepted/merged (note that some violations can be falsely reported as such, so exceptions which can be ignored may occur!). To ease this process, you should use development environment which checks your code for code and styling violations on the fly, i.e. before you make a pull request. We suggest using _Atom_, as packages (plugins) used by our team aren't guaranteed to exist and/or work for other text editors!
-
-### Atom packages and their plugins
-
-* [linter](https://atom.io/packages/linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings.
-* [linter-rubocop](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide.
-* [linter-eslint](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax. You also need to install [eslint-config-google](https://github.com/google/eslint-config-google) - _ESLint_ shareable config file for the Google coding style, on which our coding style is based.
-* [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax.
-* [linter-erb](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking.<br>
-* [atom-beautify](https://atom.io/packages/atom-beautify) - styles the code of _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files, because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation. After installation, inside _Atom_ go to this package's settings and check _Beautify On Save_ for _ERB_.<br>
-**NOTE**:
- * In some cases (e.g. when using `do` with _ERB_ methods like `link_to`, i.e. `<%= link_to ... do %>`, if the statement part doesn't have additional parameters (if any) in one line) _linter-eslint_ linter plugin reports additional falsely errors. To avoid this, always double-save a file, and you'll only get _"unexpected end-of-input, expecting ')'"_ error at the last (blank) line of the file, which can be ignored, since this is an issue of this package.
- * Check if the file was formatted correctly, because things like `< / div>` won't get corrected by itself to `</div>`, and hence the whole file won't be formatted correctly, until you correct these kind of things manually.
- * Some line length may get longer than the maximum allowed when saving (and hence formatting on save), but this is OK, since this is again an issue of this package.
