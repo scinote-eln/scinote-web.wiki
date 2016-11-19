@@ -2,7 +2,7 @@
 
 Welcome to the **sciNote** - open source electronic lab notebook ([ELN](https://en.wikipedia.org/wiki/Electronic_lab_notebook)), developed and maintained by BioSistemika USA, LLC.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the sciNote project. For other informations please visit [sciNote website](http://scinote.net/).
+This wiki is the main source of documentation for **developers** working with (or contributing to) the sciNote project. For other information please visit [sciNote website](http://scinote.net/).
 
 ## Quick navigation
 
