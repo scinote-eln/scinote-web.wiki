@@ -156,7 +156,7 @@ Calling `rake data:clean` will execute both above tasks.
 
 ### Notifications
 
-To generate a new system notification that will be sent to all sciNote users, execute `rake notifications:new_system[title, message`. Title & message can contain `HTML` tags.
+To generate a new system notification that will be sent to all sciNote users, execute `rake notifications:new_system[title, message]`. Title & message can contain `HTML` tags.
 
 ## Mailer
 
