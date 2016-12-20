@@ -1,4 +1,4 @@
-[Home](home)
+[Home](index)
 * [About sciNote](about-scinote)
  * [What is sciNote](about-scinote#what-is-scinote)
  * [How it works](about-scinote#how-it-works)
