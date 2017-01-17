@@ -31,6 +31,8 @@ We will consider high quality pull requests.
   * When merging a database-related pull request, always make sure that [schema.rb](db/schema.rb) gets updated. This often means editing `schema.rb` by hand. Make sure all changes are persisted into this document, and that the schema version (`ActiveRecord::Schema.define(version: <version>)`) equals to the last migration in the application.
 3. All contributions need to follow our [codestyle](#user-content-code-style). We use [Hound](https://houndci.com/repos), so all pull requests will automatically be reviewed for codestyle by Hound and raised comments for all code validations. With some exceptions (Hound is pricky on some occasions), all Hound comments must be resolved before a pull request can be merged into the codebase.
 
+4. This [blog post](https://alexgaynor.net/2013/sep/26/effective-code-review/) from Alex Gaynor nicely explains the _whats_, _wheres_, and all the other things about quality pull requests, as well as how to open them and review them.
+
 ### Contributor License Agreement (CLA)
 
 In order to accept your pull request, we need you to submit a CLA. You only need to do this once. If you are submitting a pull request for the first time, just let us know that you have completed the CLA and we can cross-check with your GitHub username.
