@@ -95,6 +95,7 @@ The following table describes all available environmental variables for sciNote 
 | AWS_SECRET_ACCESS_KEY   | No*       | If storing files on Amazon S3, this must contain access key for accessing AWS S3 API. |
 | AWS_ACCESS_KEY_ID       | No*       | If storing files on Amazon S3, this must contain access key ID for AWS S3. |
 | S3_BUCKET               | No*       | If storing files on Amazon S3, this must contain S3 bucket on which files are stored. |
+| S3_HOST_NAME            | No*       | If storing files on Amazon S3, this must contain the S3 service host name.                 |
 | AWS_REGION              | No*       | If storing files on Amazon S3, this must contain the AWS region. |
 | **Mailer**              |           |             |
 | MAIL_FROM               | Yes       | The **from** address for emails sent from sciNote. |
@@ -209,7 +210,6 @@ For deployment of sciNote onto Heroku, additional environmental variables need t
 | WEB_CONCURRENCY          | Yes       | The concurrency of the server. See Heroku specifications for details.                      |
 | MAX_THREADS              | Yes       | The max. number of threads. See Heroku specifications for details.                         |
 | PORT                     | Yes       | The port on which the application should run. See Heroku specifications for details.       |
-| S3_HOST_NAME             | No*       | If storing files on Amazon S3, this must contain the S3 service host name.                 |
 | RAILS_FORCE_SSL          | Yes       | If set to `1`, enforce SSL communication on all levels of application.                     |
 | DATABASE_URL             | Yes       | Full URL for connecting to PostgreSQL database.                                            |
 
