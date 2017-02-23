@@ -151,6 +151,7 @@ The following table describes all available environmental variables for sciNote 
 | **Sign-up process**     |           |             |
 | ENABLE_EMAIL_CONFIRMATIONS | No     | Whether to require users to confirm the following actions: signing-up, signing-up after being invited, and changing their e-mail. Defaults to `true` on `development` and `production` environments, and to `false` on `test` environment. |
 | ENABLE_RECAPTCHA        | No        | Whether to enable [Google reCaptcha](https://www.google.com/recaptcha/) on sign-up and confirm invitation pages. Defaults to `false`. |
+| ENABLE_USER_REGISTRATION | No | Whether to publicly enable users to register/sign-up. Defaults to `true`. |
 | RECAPTCHA_SITE_KEY      | No*       | If using reCaptcha, this is the site key (see reCaptcha docs). |
 | RECAPTCHA_SECRET_KEY    | No*       | If using reCaptcha, this is the secret key (see reCaptcha docs). |
 
