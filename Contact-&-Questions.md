@@ -1,1 +1,1 @@
-Check out our [Contact us](http://scinote.net/about-us/) page for different ways of getting in touch with us.
+Check out our [Support](https://scinote.net/support/) page for FAQ, as well as different ways of getting in touch with us.
