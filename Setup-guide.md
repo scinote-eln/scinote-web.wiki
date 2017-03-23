@@ -222,7 +222,7 @@ sciNote needs a configured SMTP mail server to work properly. See [environmental
 
 ## Office Online integration
 
-sciNote can be integrated with the Office Online. *TODO*
+sciNote can be integrated with an Office Online Server to enable viewing and edition of documents directly in the browser. To enable this integration using the Microsoft Office Online servers, you will need to join the [Office Cloud Storage Partner Program](https://dev.office.com/programs/officecloudstorage) and set up the WOPI_* environment variables. 
 
 ## Deploy onto Heroku
 
