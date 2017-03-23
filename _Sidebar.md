@@ -9,6 +9,7 @@
  * [Environmental variables](setup-guide#environmental-variables)
  * [Rake tasks](setup-guide#rake-tasks)
  * [Mailer](setup-guide#mailer)
+ * [Office Online integration](setup-guide#office-online-integration)
  * [Deploy onto Heroku](setup-guide#deploy-onto-heroku)
  * [Testing](setup-guide#testing)
 * [Contributing & Collaboration](contributing-&-collaboration)
