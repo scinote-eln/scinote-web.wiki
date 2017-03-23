@@ -220,6 +220,10 @@ To generate a new system notification that will be sent to all sciNote users, ex
 
 sciNote needs a configured SMTP mail server to work properly. See [environmental variables](#user-content-environmental-variables) for configuration of the mailer.
 
+## Office Online integration
+
+sciNote can be integrated with the Office Online. *TODO*
+
 ## Deploy onto Heroku
 
 Before deploying to Heroku, install heroku client as describe on offical website. To use existing heroku application, add new git remote repository.
