@@ -154,6 +154,14 @@ The following table describes all available environmental variables for sciNote 
 | ENABLE_USER_REGISTRATION | No | Whether to publicly enable users to register/sign-up. Defaults to `true`. |
 | RECAPTCHA_SITE_KEY      | No*       | If using reCaptcha, this is the site key (see reCaptcha docs). |
 | RECAPTCHA_SECRET_KEY    | No*       | If using reCaptcha, this is the secret key (see reCaptcha docs). |
+| **Office Online integration** | | |
+| WOPI_ENABLED | No | Whether to enable Office Online integration. Defaults to `false`. |
+| WOPI_TEST_ENABLED | No* | Whether to enable [testing](http://wopi.readthedocs.io/en/latest/build_test_ship/validator.html) of WOPI integration by opening `.wopitest` files. Defaults to `false`. |
+| WOPI_DISCOVERY_URL | No* | If using WOPI, this is the [discovery URL](http://wopi.readthedocs.io/en/latest/discovery.html) provided by Microsoft. |
+| WOPI_ENDPOINT_URL | No* | If using WOPI, this is the endpoint URL on which the WOPI API will be available. |
+| WOPI_BREADCRUMBS_HOST | No* | If using WOPI, this is the URL of sciNote server to be reachable from Microsoft Office Online. |
+| USER_SUBDOMAIN | No* | If using WOPI, the only subdomain that will be allowed to access all non-WOPI routes. |
+| WOPI_SUBDOMAIN | No* | If using WOPI, the WOPI subdomain. |
 
 ## Rake tasks
 
