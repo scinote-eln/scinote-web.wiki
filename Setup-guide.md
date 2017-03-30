@@ -224,6 +224,26 @@ sciNote needs a configured SMTP mail server to work properly. See [environmental
 
 sciNote can be integrated with an Office Online Server to enable viewing and edition of documents directly in the browser. To enable this integration using the Microsoft Office Online servers, you will need to join the [Office Cloud Storage Partner Program](https://dev.office.com/programs/officecloudstorage) and set up the `WOPI_*` environment variables. 
 
+## Running inside Docker containers in production mode with docker-compose
+
+In order to run SciNote application in production inside Docker you'll need docker engine version 1.12.0+ itself and docker-compose with version 1.6.0+.
+Also you'll need to set environment variables in `production.env` file, variables are the same as described in Environmental variables section, only format of records is slightly different, use `KEY="VALUE"` record format. Only difference is DATABASE_URL=postgresql://postgres@db/scinote_production, should be set without quotes. This variable is used to configure database connection and by default it contains credentials to connect to PostgreSQL database inside `db` container, you will need to change this variable if you decide to use another DB or set password for default db user. You can generate default minimal production.env file with `make config-production`, it will generate SECRET_KEY_BASE and PAPERCLIP_HASH_SECRET as well. 
+After setting all required variables you need to build docker image with `make docker-production`, it will install all needed Gems and pre-compile assets. 
+Now, when build is finished, it is needed to initialize the database(if you do a new install). It can be done with `make database-production`. Now database is initialized and running inside `scinote_db_production` container. This container is configured to keep all DB files in the persistent Docker volume named `scinote_production_postgres`, by default it is placed in /var/lib/docker/volumes of the host system. There is also another persistent docker volume `scinote_production_files`, it is used for storing generated and uploaded files if you configure local file storage. These volumes will be kept in case you delete containers, but `docker rm` with `-v` flag will also delete volumes. Also keep in mind that `docker-compose down` with `-v` key also deletes volumes.
+Background jobs worker will be running in the separate container called 'scinote_jobs_production'.
+
+Now you can start SciNote with `docker-compose -f ./docker-compose.production.yml up`. Use `docker-compose -f ./docker-compose.production.yml up -d` to start it in the background mode. Please consult docker-compose documentation for the rest of supported commands.
+
+So basically sequence of commands to setup SciNote is:
+
+`make config-production`
+
+`make docker-production`
+
+`make database-production`
+
+`docker-compose -f ./docker-compose.production.yml up`
+
 ## Deploy onto Heroku
 
 Before deploying to Heroku, install heroku client as describe on offical website. To use existing heroku application, add new git remote repository.
