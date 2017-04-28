@@ -51,7 +51,7 @@ We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimete
 
 ### Atom configuration
 
-[Atom](https://atom.io/) is an advanced text editor that supports all the mentioned linters. The code styling rules are included in the repository, and can be read by Atom's packages. Below is a list of packages/plugins that should get required linters working in _Atom_.
+[Atom (1.16.0)](https://atom.io/) is an advanced text editor that supports all the mentioned linters. The code styling rules are included in the repository, and can be read by Atom's packages. Below is a list of packages/plugins that should get required linters working in _Atom_.
 
 * [linter (2.1.4)](https://atom.io/packages/linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings.
 * [linter-rubocop (2.1.1)](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide.
