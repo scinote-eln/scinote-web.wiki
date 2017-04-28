@@ -43,8 +43,8 @@ In order to accept your pull request, we need you to submit a CLA. You only need
 
 We keep sciNote's codebase consistent by using various code styling conventions. We want to keep this practice in the future, therefore all contributions should follow the below code styling rules provided by various linter configuration files:
 
-* `JavaScript` - [ESLint](http://eslint.org/) - [.eslintrc.json](https://github.com/biosistemika/scinote-web/blob/master/.eslintrc.json), [.jsbeautifyrc](https://github.com/biosistemika/scinote-web/blob/master/.jsbeautifyrc).
 * `Ruby` - [RuboCop](http://batsov.com/rubocop/) - [.rubocop.yml](https://github.com/biosistemika/scinote-web/blob/master/.rubocop.yml).
+* `JavaScript` - [ESLint](http://eslint.org/) - [.eslintrc.json](https://github.com/biosistemika/scinote-web/blob/master/.eslintrc.json), [.jsbeautifyrc](https://github.com/biosistemika/scinote-web/blob/master/.jsbeautifyrc).
 * `Sass` - [scsslint](https://github.com/brigade/scss-lint) - [.scss-lint.yml](https://github.com/biosistemika/scinote-web/blob/master/.scss-lint.yml).
 
 We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimetext.com/3) or [Vim](http://www.vim.org/) for sciNote development, but you can of course use anything to your liking.
@@ -53,12 +53,12 @@ We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimete
 
 [Atom](https://atom.io/) is an advanced text editor that supports all the mentioned linters. The code styling rules are included in the repository, and can be read by Atom's packages. Below is a list of packages/plugins that should get required linters working in _Atom_.
 
-* [linter](https://atom.io/packages/linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings.
-* [linter-rubocop](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide.
-* [linter-eslint](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax. You also need to install [eslint-config-google](https://github.com/google/eslint-config-google) - _ESLint_ shareable config file for the Google coding style, on which our coding style is based.
-* [linter-scss-lint](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax.
-* [linter-erb](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking.<br>
-* [atom-beautify](https://atom.io/packages/atom-beautify) - styles the code of _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files, because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation. After installation, inside _Atom_ go to this package's settings and check _Beautify On Save_ for _ERB_.<br>
+* [linter (2.1.4)](https://atom.io/packages/linter) - a base linter, which provides support for analysing code for potential code and styling errors and warnings.
+* [linter-rubocop (2.1.1)](https://atom.io/packages/linter-rubocop) - this _Linter_ plugin for provides an interface to [RuboCop](http://batsov.com/rubocop/). It's a _Ruby_ static code analyzer, based on the community Ruby style guide.
+* [linter-eslint 8.1.7](https://atom.io/packages/linter-eslint) - this _Linter_ plugin for provides an interface to [ESLint](http://eslint.org/). It will be used with files that have the _JavaScript_ syntax. You also need to install [eslint-config-google](https://github.com/google/eslint-config-google) - _ESLint_ shareable config file for the Google coding style, on which our coding style is based.
+* [linter-scss-lint (3.1.0)](https://atom.io/packages/linter-scss-lint) - this _Linter_ plugin provides an interface to [scsslint](https://github.com/brigade/scss-lint). It will be used with files that have the _SCSS_ syntax.
+* [linter-erb (1.1.0)](https://atom.io/packages/linter-erb) - this package will lint your _ERB_ files in Atom by running them through `erb -x` and sending the output to `ruby -c` for checking.<br>
+* [atom-beautify (0.29.23)](https://atom.io/packages/atom-beautify) - styles the code of _HTML_, _CSS_, _JavaScript_, _PHP_, _Python_, _Ruby_, _Java_, _C_, _C++_, _C#_, _Objective-C_, _CoffeeScript_, _TypeScript_, _Coldfusion_, _SQL_, and more. We only use it only for _ERB_ files, because _linter-erb_ linter plugin only does code semantic validation, but not code styling validation. After installation, inside _Atom_ go to this package's settings and check _Beautify On Save_ for _ERB_.<br>
 
 > **NOTE**
 > * In some cases (e.g. when using `do` with _ERB_ methods like `link_to`, i.e. `<%= link_to ... do %>`, if the statement part doesn't have additional parameters (if any) in one line) _linter-eslint_ linter plugin reports additional falsely errors. To avoid this, always double-save a file, and you'll only get _"unexpected end-of-input, expecting ')'"_ error at the last (blank) line of the file, which can be ignored, since this is an issue of this package.
