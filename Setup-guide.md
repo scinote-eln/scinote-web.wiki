@@ -193,7 +193,7 @@ To simplify adding of new users to the system, couple of special `rake` tasks ha
 The first, `rake db:add_user` simply queries all the information for a specific user via STDIN, and then proceeds to create the user.
 
 The second task, `rake db:load_users[file_path,create_orgs]` takes 2 parameters as an input:
-* Path to `.yml` file containing list of users & organizations to be added. The YAML file needs to be structured properly - field names must match those in the database, users need to have a name `user_<id>`, and organizations name `org_<id>`. For an example load users file, see [db/load_users_template.yml](https://github.com/biosistemika/scinote-web/blob/master/db/load_users_template.yml) file.
+* Path to `.yml` file containing list of users & teams to be added. The YAML file needs to be structured properly - field names must match those in the database, users need to have a name `user_<id>`, and teams name `team_<id>`. For an example load users file, see [db/load_users_template.yml](https://github.com/biosistemika/scinote-web/blob/master/db/load_users_template.yml) file.
 * A boolean ('true' or 'false') whether to create individual teams for each user or not.
 
 ### Generating fake data
