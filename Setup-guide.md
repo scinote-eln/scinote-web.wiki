@@ -99,7 +99,6 @@ MAIL_SERVER_URL: "scinote.yourdomain.com"
 
 # File storage
 PAPERCLIP_STORAGE: "filesystem"
-PAPERCLIP_DIRECT_UPLOAD: "false"
 AWS_ACCESS_KEY_ID: ""
 AWS_REGION: ""
 AWS_SECRET_ACCESS_KEY: ""
@@ -133,7 +132,6 @@ The following table describes all available environmental variables for sciNote 
 | NAVBAR_SHOW_VERSION     | No        | Whether to show application version in the navbar. Defaults to `true` on `development` and `test` environments, and to `false` on `production` environment. |
 | **File storage**        |           |             |
 | PAPERCLIP_STORAGE       | Yes       | Set to `'s3'` to store files on Amazon S3, or `'filesystem'` to store files on local server. If storing on S3, additional parameters need to be specified. |
-| PAPERCLIP_DIRECT_UPLOAD | No*       | If storing files on Amazon S3, this must be set either to `1` (to upload files directly from client-side to S3, without passing through sciNote server) or to `0` (to upload files to S3 through sciNote server). |
 | AWS_SECRET_ACCESS_KEY   | No*       | If storing files on Amazon S3, this must contain access key for accessing AWS S3 API. |
 | AWS_ACCESS_KEY_ID       | No*       | If storing files on Amazon S3, this must contain access key ID for AWS S3. |
 | S3_BUCKET               | No*       | If storing files on Amazon S3, this must contain S3 bucket on which files are stored. |
