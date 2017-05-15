@@ -98,12 +98,17 @@ SMTP_PASSWORD: "<<smtp_password>>"
 MAIL_SERVER_URL: "scinote.yourdomain.com"
 
 # File storage
+
+# For local file storage
 PAPERCLIP_STORAGE: "filesystem"
-AWS_ACCESS_KEY_ID: ""
-AWS_REGION: ""
-AWS_SECRET_ACCESS_KEY: ""
-S3_BUCKET: ""
-S3_HOST_NAME: ""
+
+# For S3 file storage
+#PAPERCLIP_STORAGE: "s3"
+#AWS_ACCESS_KEY_ID: ""
+#AWS_REGION: ""
+#AWS_SECRET_ACCESS_KEY: ""
+#S3_BUCKET: ""
+#S3_HOST_NAME: ""
 
 # This is needed for 'better errors' gem in development mode
 TRUSTED_IP: "172.17.0.1"
