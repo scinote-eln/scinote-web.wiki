@@ -238,13 +238,21 @@ Don't forget to migrate ENV variables from `config/application.yml` into `produc
 
 After all of the above steps are done, you can finally update application files and run DB migrations as described [here](#upgrading-scinote-installation-running-in-production-mode).
 
-### Upgrading SciNote installation running in production mode
+### Upgrading sciNote installation running in production mode
 
-First of all it is needed to rebuild docker images using new version of SciNote. Stop existing instance(if it is running).Then just run `make docker-production` in order to rebuild images.
-Now it is needed to migrate data in database.
-Open command prompt inside web container with `make cli-production` and inside it run migrations with `rake db:migrate`.
-After migrations finished you can start application in normal way with `docker-compose -f ./docker-compose.production.yml up`.
-On rare occasion it is needed to run additional migration scripts, please check Release Notes for that. 
+After downloading the new version of sciNote application files, the following needs to be done to upgrade a running sciNote instance running in production Docker mode.
+
+**1. Rebuild Docker images**
+
+First of all, you will need to rebuild Docker images using the new version of sciNote. That means that you need to stop the current instance (if it is running), and then run the command `make docker-production`.
+
+**2. Migrate database data**
+
+Open command prompt inside the web container with `make cli-production` and, once inside it, run migrations with the following command: `rake db:migrate`. On rare occasions, you will also need to run additional migration scripts, please check Release Notes for that.
+
+**3. Restart**
+
+After migrations are finished, you can start the application normally with the command `docker-compose -f ./docker-compose.production.yml up`. 
 
 ## Rake tasks
 
