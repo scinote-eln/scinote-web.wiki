@@ -207,7 +207,7 @@ If you are using some custom setup and want switch to production configuration w
 Easiest way to do it is just to dump db from old container and restore it to the new one(after update of the application files) using your preferred db client and login credentials from your config file. You can do it inside of the web container after entering shell with `make cli` and `pg_dump` or with any GUI tool(like pgAdmin), you can find IP address of the db container with `docker inspect` and name of db container which will be in most cases `web_db_1`. But it is needed to do before updating source tree of application. 
 Also if you are using local file storage, you will need to move user's files from ./public/system directory in application directory to the docker volume `scinote_production_files`.
 And don't forget to migrate ENV variables from `config/application.yml` to `production.env`.
-After that you can update application sources and run DB migrations as described [here]()
+After that you can update application sources and run DB migrations as described [here](#upgrading-scinote-installation-running-in-production-mode)
 
 ### Upgrading SciNote installation running in production mode
 
