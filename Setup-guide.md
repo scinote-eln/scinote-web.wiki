@@ -21,6 +21,8 @@ The following are minimal steps needed to start sciNote in development environme
 7. Inside another CLI window (also from sciNote folder), run command `make worker`. This command should start the background worker process which is used by sciNote for a lot of demanding tasks.
 8. Open your favourite browser and navigate to [http://localhost:3000](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) to login, or sign up for a new account.
 
+If you need to run server in production please check [this section](#running-inside-docker-containers-in-production-mode-with-docker-compose)
+
 ### OS-specific Install Instructions
 
 **Debian**
