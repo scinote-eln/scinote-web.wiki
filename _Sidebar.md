@@ -7,7 +7,7 @@
 * [Setup Guide](setup-guide)
  * [Build & run](setup-guide#build-&-run)
  * [Environmental variables](setup-guide#environmental-variables)
- * [Running inside Docker containers in production mode](setup-guide#production-mode-in-docker-containers)
+ * [Production mode (in Docker containers)](setup-guide#production-mode-in-docker-containers)
  * [Rake tasks](setup-guide#rake-tasks)
  * [Mailer](setup-guide#mailer)
  * [Office Online integration](setup-guide#office-online-integration)
