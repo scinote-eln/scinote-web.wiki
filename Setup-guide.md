@@ -216,13 +216,27 @@ make database-production
 docker-compose -f ./docker-compose.production.yml up
 ```
 
-### Migrating to the new production setup 
+### Migrating to new production setup 
 
-If you are using some custom setup and want switch to production configuration which was introduced in version 1.10.0, it is needed to move database data from old DB to the new one running in `scinote_db_production` container.
-Easiest way to do it is just to dump db from old container and restore it to the new one(after update of the application files) using your preferred db client and login credentials from your config file. You can do it inside of the web container after entering shell with `make cli` and `pg_dump` or with any GUI tool(like pgAdmin), you can find IP address of the db container with `docker inspect` and name of db container which will be in most cases `web_db_1`. But it is needed to do before updating source tree of application. 
-Also if you are using local file storage, you will need to move user's files from ./public/system directory in application directory to the docker volume `scinote_production_files`.
-And don't forget to migrate ENV variables from `config/application.yml` to `production.env`.
-After that you can update application and run DB migrations as described [here](#upgrading-scinote-installation-running-in-production-mode)
+If you are using some old/custom setup, and want to switch to production mode which was introduced in version 1.10.0 (see above), you will need to perform the following steps before updating the application files.
+
+**1. Migrate database data**
+
+You will need to migrate database data from old database to the new one running in `scinote_db_production` container. The easiest way to do this is to dump data from the old container and restore it into the new one. You can do this by using your preferred database client and login credentials from your config file. For example, you can do it inside the web container after entering shell with `make cli` and `pg_dump` or with any GUI tool (like pgAdmin). You can find the IP address of the local database container by running `docker inspect` and inspecting the output (in most cases, name of the database container will be similar to e.g. `web_db_1`).
+
+> **Important!** You should extract the old database dump before updating the source code tree of the application.
+
+**2. Migrate files**
+
+If you are using local file storage, you will also need to move user's files from `./public/system` directory in application directory to the Docker volume `scinote_production_files`.
+
+**3. Migrate ENV variables**
+
+Don't forget to migrate ENV variables from `config/application.yml` into `production.env`. See [previous section](#user-content-running-server-in-production-mode) on rules for `production.env`.
+
+**4. Update source files**
+
+After all of the above steps are done, you can finally update application files and run DB migrations as described [here](#upgrading-scinote-installation-running-in-production-mode).
 
 ### Upgrading SciNote installation running in production mode
 
