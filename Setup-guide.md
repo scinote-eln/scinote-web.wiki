@@ -285,14 +285,6 @@ The second task, `rake db:load_users[file_path,create_orgs]` takes 2 parameters 
 * Path to `.yml` file containing list of users & teams to be added. The YAML file needs to be structured properly - field names must match those in the database, users need to have a name `user_<id>`, and teams name `team_<id>`. For an example load users file, see [db/load_users_template.yml](https://github.com/biosistemika/scinote-web/blob/master/db/load_users_template.yml) file.
 * A boolean ('true' or 'false') whether to create individual teams for each user or not.
 
-### Generating fake data
-
-For testing purposes, two special tasks that will populate the database with randomized, fake data, have been implemented.
-
-The first, `rake db:fake:generate`, will add fake data to an existing database. Since the algorithm that generates randomized data relies heavily on querying existing entries in database, use of this task is **not advisable**.
-
-It is **much better** to use `rake db:fake` task, that will drop the database first, recreate it, and populate it with fake data afterwards.
-
 ### Web statistics
 
 To check current login statistics of registered users, use `rake web_stats:login` task. To check the last login of any user to the system, use `rake web_stats:last_login` task.
