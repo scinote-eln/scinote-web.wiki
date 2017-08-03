@@ -187,7 +187,7 @@ New functionality for running in production mode was introduced with sciNote ver
 
 You'll also need to set environment variables in `production.env` file; variables are the same as described in [Environmental variables section](#user-content-environmental-variables), the only differences are:
 
-* format of records is changed - use `KEY="VALUE"` record format;
+* format of records is changed - use `KEY=VALUE` record format;
 * you should set `DATABASE_URL=postgresql://postgres@db/scinote_production` without quotation marks.
 
 The mentioned variable is used to configure database connection and by default it contains credentials to connect to the PostgreSQL database inside `db` container; you will need to change this variable if you decide to use another DB or set password for default db user.
