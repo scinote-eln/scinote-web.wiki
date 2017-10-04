@@ -1,7 +1,9 @@
 ## Button
 
-### Basic button
-Basic buttons are used the most.
+### Button types
+
+#### Basic button
+Basic button is the most commonly used button.
 
 | State                                                   | Background | Border  | Text    |
 | ------------------------------------------------------- | ---------- | ------- | ------- |
@@ -10,8 +12,8 @@ Basic buttons are used the most.
 | ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | #d4d4d4    | #8c8c8c | #333333 |
 
 
-### Primary button
-Primary buttons are used for main calls to action like _"Confirm"_, _"Create"_ or _"Save"_.
+#### Primary button
+Primary button is used for main calls to action like _"Create"_ or _"Save"_.
 
 | State                                                     | Background | Border  | Text    |
 | --------------------------------------------------------- | ---------- | ------- | ------- |
@@ -19,6 +21,13 @@ Primary buttons are used for main calls to action like _"Confirm"_, _"Create"_ o
 | ![Primary button hover](https://i.imgur.com/P03036A.png)  | #83c730    | #75b22b | #ffffff |
 | ![Primary button active](https://i.imgur.com/i2DUSz2.png) | #5a8921    | #4d751c | #ffffff |
 
+-----
+### Button order
+
+#### Pairs
+When two buttons are placed next to each on modal windows or other components:
+- Left side: [primary button](primary-button)
+- Right side: [basic button](basic-button)
 
 
 
