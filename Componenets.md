@@ -4,7 +4,7 @@
 
 :link
 
-![Primary button](https://imgur.com/62nDci8)
+![Primary button](https://i.imgur.com/62nDci8.png)
 
 background-color: #8fd13f;
 
