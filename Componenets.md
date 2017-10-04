@@ -2,28 +2,23 @@
 
 ### Primary button
 
-:link
 
+
+
+
+**Normal**  
+Background: #8fd13f  
+Border: #83c730   
+Text: #ffffff  
 ![Primary button](https://i.imgur.com/62nDci8.png)
 
-background-color: #8fd13f;
-border-color: #83c730;
-color: #ffffff;
 
+**On hover**  
+Background: #83c730  
+Border: #75b22b  
+![Primary button hover](https://i.imgur.com/zvoyWyV.png)
 
-:hover
-
-![Primary button hover](https://imgur.com/zvoyWyV)
-
-background-color: #83c730;
-
-border-color: #75b22b;
-
-
-:active
-
-![Primary button active](https://imgur.com/Vo0pgFY)
-
-background-color: #5a8921;
-
-border-color: #4d751c;
+**:active**  
+Background: #5a8921  
+Border: #4d751c  
+![Primary button active](https://i.imgur.com/Vo0pgFY.png)
