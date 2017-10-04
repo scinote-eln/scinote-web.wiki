@@ -1,6 +1,6 @@
 [Home](home)
 * [About sciNote](about-scinote)
- * [What is sciNote](about-scinote#what-is-scinote)
+  * [What is sciNote](about-scinote#what-is-scinote)
  * [How it works](about-scinote#how-it-works)
  * [Tutorials](about-scinote#tutorials)
  * [More information](about-scinote#more-information)
