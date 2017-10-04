@@ -26,8 +26,8 @@ Primary button is used for main calls to action like _"Create"_ or _"Save"_.
 
 #### Pairs
 When two buttons are placed next to each on modal windows or other components:
-- Left side: [primary button](primary-button)
-- Right side: [basic button](basic-button)
+- Left side: [primary button](#primary-button)
+- Right side: [basic button](#basic-button)
 
 
 
