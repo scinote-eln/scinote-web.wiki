@@ -12,7 +12,7 @@ Basic button is the most commonly used button.
 | ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | `#d4d4d4`    | `#8c8c8c` | `#333333` |
 
 ### Primary button
-Primary button is used for main calls to action like _"Create"_ or _"Save"_.
+Primary button is used for main calls to action like _Create_ or _Save_.
 
 | State                                                     | Background   | Border    | Text      |
 | --------------------------------------------------------- | ------------ | --------- | --------- |
