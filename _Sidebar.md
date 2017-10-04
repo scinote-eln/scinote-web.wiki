@@ -14,6 +14,7 @@
   * [Deploy onto Heroku](setup-guide#deploy-onto-heroku)
   * [Testing](setup-guide#testing)
 * [Style guide](style-guide)
+  * [Components](components)
 * [Contributing & collaboration](contributing-&-collaboration)
   * [Issue reporting](contributing-&-collaboration#issue-reporting)
   * [Pull requests](contributing-&-collaboration#pull-requests)
