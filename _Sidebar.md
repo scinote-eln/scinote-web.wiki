@@ -19,5 +19,5 @@
   * [Code style](contributing-&-collaboration#code-style)
 * [Contact & questions](contact-&-questions)
 * [Style guide](style-guide)
-  * [Components](components)
-    * [Button](button)
+* [Components](components)
+  * [Button](button)
