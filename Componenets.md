@@ -7,9 +7,7 @@
 ![Primary button](https://i.imgur.com/62nDci8.png)
 
 background-color: #8fd13f;
-
 border-color: #83c730;
-
 color: #ffffff;
 
 
