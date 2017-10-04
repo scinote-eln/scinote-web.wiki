@@ -1,24 +1,26 @@
 ## Button
 
+### Basic button
+Basic buttons are used the most.
+
+| State                                                   | Background | Border  | Text    |
+| ------------------------------------------------------- | ---------- | ------- | ------- |
+| ![Basic button normal](https://i.imgur.com/zaPOY9H.png) | #ffffff    | #cccccc | #333333 |
+| ![Basic button hover](https://i.imgur.com/FPGHfqV.png)  | #e6e6e6    | #adadad | #333333 |
+| ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | #d4d4d4    | #8c8c8c | #333333 |
+
+
 ### Primary button
+Primary buttons are used for main calls to action like _"Confirm"_, _"Create"_ or _"Save"_.
+
+| State                                                     | Background | Border  | Text    |
+| --------------------------------------------------------- | ---------- | ------- | ------- |
+| ![Primary button normal](https://i.imgur.com/qwHg8VL.png) | #8fd13f    | #83c730 | #ffffff |
+| ![Primary button hover](https://i.imgur.com/P03036A.png)  | #83c730    | #75b22b | #ffffff |
+| ![Primary button active](https://i.imgur.com/i2DUSz2.png) | #5a8921    | #4d751c | #ffffff |
 
 
 
 
 
-**Normal**  
-Background: #8fd13f  
-Border: #83c730   
-Text: #ffffff  
-![Primary button](https://i.imgur.com/62nDci8.png)
 
-
-**On hover**  
-Background: #83c730  
-Border: #75b22b  
-![Primary button hover](https://i.imgur.com/zvoyWyV.png)
-
-**:active**  
-Background: #5a8921  
-Border: #4d751c  
-![Primary button active](https://i.imgur.com/Vo0pgFY.png)
