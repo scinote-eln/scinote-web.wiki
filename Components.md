@@ -50,4 +50,4 @@ _Right button placement (modal window)._
 ![Button placement on wider scrollable element](https://i.imgur.com/vjPrZqA.png)  
 _Rarer left button placement (protocol steps)._
 
-⚡
+[⚡](#button)
