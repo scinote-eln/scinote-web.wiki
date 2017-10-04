@@ -8,11 +8,11 @@ This GitHub repository is a place to discuss *sciNote* source code. If you have 
 
 If we receive a lot of similar feedback, we will try to provide better instructions / readme-s / tutorials.
 
-## Issue Reporting
+## Issue reporting
 
 For issue reporting, please visit our [Jira page](https://scinote.atlassian.net). It is an open source Jira that requires no sign-up (you can report issues as anonymous user). Detailed instructions about issue reporting are documented there.
 
-## Pull Requests
+## Pull requests
 
 We will consider high quality pull requests.
 
