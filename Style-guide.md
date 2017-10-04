@@ -1,0 +1,1 @@
+This style guide describes everything from how elements are arranged and positioned in sciNote to how they are colored, written and how they behave when user interacts with them.
