@@ -3,7 +3,7 @@
 ## Button types
 
 ### Basic button
-Basic button is the most commonly used button.
+The most commonly used button.
 
 | State                                                   | Background   | Border    | Text      |
 | ------------------------------------------------------- | ------------ | --------- | --------- |
@@ -12,7 +12,7 @@ Basic button is the most commonly used button.
 | ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | `#d4d4d4`    | `#8c8c8c` | `#333333` |
 
 ### Primary button
-Primary button is used for main calls to action like _Create_ or _Save_.
+Used for calls to action like _Create_ or _Save_.
 
 | State                                                     | Background   | Border    | Text      |
 | --------------------------------------------------------- | ------------ | --------- | --------- |
@@ -20,7 +20,7 @@ Primary button is used for main calls to action like _Create_ or _Save_.
 | ![Primary button hover](https://i.imgur.com/P03036A.png)  | `#83c730`    | `#75b22b` | `#ffffff` |
 | ![Primary button active](https://i.imgur.com/i2DUSz2.png) | `#5a8921`    | `#4d751c` | `#ffffff` |
 
-[⚡](#button)
+[⛺](#button)
 
 ## Button order
 When two buttons are placed next to each on modal windows or other components, they are arranged:
@@ -29,7 +29,7 @@ When two buttons are placed next to each on modal windows or other components, t
 
 ![Button pair](https://i.imgur.com/bNDCDtX.png)
 
-[⚡](#button)
+[⛺](#button)
 
 ## Button placement
 Buttons are almost always on the **right side**. They are on the left side only when:
@@ -39,9 +39,9 @@ Buttons are almost always on the **right side**. They are on the left side only 
 ![Button placement on modal window](https://i.imgur.com/tVxKwEu.png)  
 _Right button placement (modal window)._
 
-[⚡](#button)
+[⛺](#button)
 
 ![Button placement on wider scrollable element](https://i.imgur.com/vjPrZqA.png)  
-_Rarer left button placement (protocol steps)._
+_Left button placement (protocol steps)._
 
-[⚡](#button)
+[⛺](#button)
