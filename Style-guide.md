@@ -1,7 +1,9 @@
-sciNote style guide describes everything from how elements are arranged and positioned to how they are colored, written and how they behave when user interacts with them. This style guide is still in progress.
+sciNote style guide describes everything from how elements are arranged and positioned to how they are colored, written and how they behave when user interacts with them.
 
 Contents
 ----------------
+* Guidelines (_in progress_)
+* Style (_in progress_)
 * [Components](components)
 
 ⛺
