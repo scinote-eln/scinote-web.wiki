@@ -4,7 +4,7 @@ Welcome to the [**sciNote** - open source electronic lab notebook](http://scinot
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the sciNote project. For other information please visit [sciNote website](http://scinote.net/).
 
-## Quick navigation
+## Contents
 
 * [About sciNote](about-scinote)
 * [Setup guide](setup-guide)
