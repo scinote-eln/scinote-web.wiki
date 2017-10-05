@@ -10,3 +10,4 @@ This wiki is the main source of documentation for **developers** working with (o
 * [Setup guide](setup-guide)
 * [Contributing & collaboration](contributing-&-collaboration)
 * [Contact & questions](contact-&-questions)
+* [Style guide](style-guide)
