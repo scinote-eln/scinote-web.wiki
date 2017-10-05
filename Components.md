@@ -6,11 +6,11 @@
 * [Table](#table)
   * [Column width](#column-width)
 
-# Button
+## Button
 
-## Button types
+### Button types
 
-### Basic button
+#### Basic button
 The most commonly used button.
 
 | State                                                   | Background   | Border    | Text      |
@@ -19,7 +19,7 @@ The most commonly used button.
 | ![Basic button hover](https://i.imgur.com/FPGHfqV.png)  | `#e6e6e6`    | `#adadad` | `#333333` |
 | ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | `#d4d4d4`    | `#8c8c8c` | `#333333` |
 
-### Primary button
+#### Primary button
 Used for calls to action like _Create_ and _Save_.
 
 | State                                                     | Background   | Border    | Text      |
@@ -30,7 +30,7 @@ Used for calls to action like _Create_ and _Save_.
 
 [⛺](#top)
 
-## Button order
+### Button order
 When two buttons are placed next to each on modal windows or other components, they are arranged:
 * Left side: [Primary button](#primary-button)
 * Right side: [Basic button](#basic-button)
@@ -39,7 +39,7 @@ When two buttons are placed next to each on modal windows or other components, t
 
 [⛺](#top)
 
-## Button placement
+### Button placement
 Buttons are almost always on the **right side**. They are on the left side only when:
 * they are on a component wider than 800px and
 * scroll together with their content.
@@ -56,7 +56,7 @@ _Left button placement (protocol steps)._
 
 [⛺](#top)
 
-# Table
+## Table
 
 ### Column width
 When screen is wider than the table, there is a lot of extra padding that needs to be distributed among columns. Try to use a **library** for this, one that assigns extra padding to columns proportionally to their content. Also note:
