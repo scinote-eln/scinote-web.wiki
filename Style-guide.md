@@ -3,3 +3,7 @@ sciNote style guide describes everything from how elements are arranged and posi
 Contents
 ----------------
 * [Components](components)
+
+⛺
+
+Images accessible at [imgur.com/a/3HpbB](https://imgur.com/a/3HpbB).
