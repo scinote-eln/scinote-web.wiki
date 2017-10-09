@@ -11,31 +11,40 @@
 ### Button types
 
 #### Basic button
-The most commonly used button.
+Used for secondary actions like _Cancel_ and toolbar actions like _Edit_ and _Export_.
+
+|![Primary button examples](https://i.imgur.com/QJIzYZY.png)|
+|-----------------------------------------------------------|
 
 | State                                                   | Background   | Border    | Text      |
 | ------------------------------------------------------- | ------------ | --------- | --------- |
-| ![Basic button normal](https://i.imgur.com/zaPOY9H.png) | `#ffffff`    | `#cccccc` | `#333333` |
-| ![Basic button hover](https://i.imgur.com/FPGHfqV.png)  | `#e6e6e6`    | `#adadad` | `#333333` |
-| ![Basic button active](https://i.imgur.com/HfRGTwQ.png) | `#d4d4d4`    | `#8c8c8c` | `#333333` |
+| ![Basic button normal](https://i.imgur.com/cAzmdss.png) | `#ffffff`    | `#cccccc` | `#333333` |
+| ![Basic button hover](https://i.imgur.com/Rmbp99Y.png)  | `#e6e6e6`    | `#adadad` | `#333333` |
+| ![Basic button active](https://i.imgur.com/ovwnGi7.png) | `#d4d4d4`    | `#8c8c8c` | `#333333` |
+
+[⛺](#top)
 
 #### Primary button
-Used for calls to action like _Create_ and _Save_.
+Used for calls to action like _Create_ and _Save_. There is usually only one primary button per component.
+
+| ![Primary button examples](https://i.imgur.com/c2iFRS9.png) |
+| ----------------------------------------------------------- |
 
 | State                                                     | Background   | Border    | Text      |
 | --------------------------------------------------------- | ------------ | --------- | --------- |
-| ![Primary button normal](https://i.imgur.com/qwHg8VL.png) | `#8fd13f`    | `#83c730` | `#ffffff` |
-| ![Primary button hover](https://i.imgur.com/P03036A.png)  | `#83c730`    | `#75b22b` | `#ffffff` |
-| ![Primary button active](https://i.imgur.com/i2DUSz2.png) | `#5a8921`    | `#4d751c` | `#ffffff` |
+| ![Primary button normal](https://i.imgur.com/J1OUO5x.png) | `#8fd13f`    | `#83c730` | `#ffffff` |
+| ![Primary button hover](https://i.imgur.com/QXRv5Ic.png)  | `#83c730`    | `#75b22b` | `#ffffff` |
+| ![Primary button active](https://i.imgur.com/UhxWFLB.png) | `#5a8921`    | `#4d751c` | `#ffffff` |
 
 [⛺](#top)
 
 ### Button order
-When two buttons are placed next to each on modal windows or other components, they are arranged:
-* Left side: [Primary button](#primary-button)
-* Right side: [Basic button](#basic-button)
+When two buttons are placed next to each other on modal windows or other components, primary buttons are on the left and basic buttons on the right.
 
-![Button pair](https://i.imgur.com/bNDCDtX.png)
+| Left                              | Right                         |
+| --------------------------------- | ----------------------------- |
+| [![Primary button](https://i.imgur.com/LCBYQWQ.png)](#primary-button) | [![Basic button](https://i.imgur.com/bey7kaO.png)](#basic-button) |
+
 
 [⛺](#top)
 
