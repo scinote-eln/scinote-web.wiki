@@ -6,6 +6,6 @@ Contents
 * Style (_in progress_)
 * [Components](components)
 
-⛺
+⚡
 
 Images accessible at [imgur.com/a/3HpbB](https://imgur.com/a/3HpbB).
