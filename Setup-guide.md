@@ -124,6 +124,8 @@ TRUSTED_IP: "172.17.0.1"
 # Various settings
 ENABLE_TUTORIAL: "true"
 
+NEW_TEAM_ON_SIGNUP: "true"
+
 ENABLE_EMAIL_CONFIRMATIONS: "false"
 
 ENABLE_RECAPTCHA: "true"
