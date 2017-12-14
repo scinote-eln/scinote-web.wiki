@@ -48,6 +48,8 @@ We keep sciNote's codebase consistent by using various code styling conventions.
 
 We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimetext.com/3) or [Vim](http://www.vim.org/) for sciNote development, but you can of course use anything to your liking.
 
+You are encouraged to install the [EditorConfig](http://editorconfig.org) plugin for your text editor / IDE to make sure your editor is properly configured in terms of indentation style / level and file encoding.
+
 ### Atom configuration
 
 [Atom (1.16.0)](https://atom.io/) is an advanced text editor that supports all the mentioned linters. The code styling rules are included in the repository, and can be read by Atom's packages. Below is a list of packages/plugins that should get required linters working in _Atom_.
