@@ -140,7 +140,7 @@ DELAYED_WORKER_SLEEP_DELAY: "60"
 DELAYED_WORKER_MAX_ATTEMPTS: "6"
 DELAYED_WORKER_MAX_RUN_TIME: "30"
 DELAYED_WORKER_READ_AHEAD: "10"
-DELAYED_WORKER_DEFAULT_QUEUE_NAME: 'default'
+DELAYED_WORKER_DEFAULT_QUEUE_NAME: "default"
 
 ```
 
@@ -184,14 +184,15 @@ The following table describes all available environmental variables for sciNote 
 | WOPI_BREADCRUMBS_HOST | No* | If using WOPI, this is the URL of sciNote server to be reachable from Microsoft Office Online. |
 | USER_SUBDOMAIN | No* | If using WOPI, the only subdomain that will be allowed to access all non-WOPI routes. |
 | WOPI_SUBDOMAIN | No* | If using WOPI, the WOPI subdomain. |
-| **Misc** | | |
-| NEW_RELIC_LICENSE_KEY | No | [New Relic](https://newrelic.com/) code metrics license key, in case you want to log code metrics with New Relic service. |
+| **Delayed worker** | | |
 | DELAYED_WORKER_DESTROY_FAILED_JOBS | No | If you want to keep failed jobs, set DELAYED_WORKER_DESTROY_FAILED_JOBS to false. The failed jobs will be marked with non-null failed_at. Default to false |
 | DELAYED_WORKER_SLEEP_DELAY | No | If no jobs are found, the worker sleeps for the amount of time specified by the sleep delay option. Default to 60 seconds. |
 | DELAYED_WORKER_MAX_ATTEMPTS | No | The default is 6 attempts. After this, the job either deleted or left in the database with "failed_at" set depends on the DESTROY_FAILED_JOBS value |
 | DELAYED_WORKER_MAX_RUN_TIME | No | The default DELAYED_WORKER_MAX_RUN_TIME is 30.minutes. If your job takes longer than that, another computer could pick it up. It's up to you to make sure your job doesn't exceed this time. You should set this for the longest time you think the job could take. |
 | DELAYED_WORKER_READ_AHEAD | No | The defaults behavior is to read 10 jobs from the queue when finding an available job. You can configure this by setting. |
 | DELAYED_WORKER_DEFAULT_QUEUE_NAME | No | Set the default queue name |
+| **Misc** | | |
+| NEW_RELIC_LICENSE_KEY | No | [New Relic](https://newrelic.com/) code metrics license key, in case you want to log code metrics with New Relic service. |
 
 ## Production mode (in Docker containers)
 
