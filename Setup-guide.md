@@ -103,6 +103,7 @@ SMTP_PORT: "25"
 SMTP_DOMAIN: "yoursmtp.com"
 SMTP_USERNAME: "user@yoursmtp.com"
 SMTP_PASSWORD: "<<smtp_password>>"
+SMTP_AUTH_METHOD: "plain"
 MAIL_SERVER_URL: "scinote.yourdomain.com"
 
 # File storage
@@ -168,6 +169,7 @@ The following table describes all available environmental variables for sciNote 
 | SMTP_DOMAIN             | Yes       | The server domain of the SMTP mailer used for delivering emails generated in sciNote. |
 | SMTP_USERNAME           | Yes       | The username for SMTP mailer used for delivering emails generated in sciNote. |
 | SMTP_PASSWORD           | Yes       | The password for SMTP mailer used for delivering emails generated in sciNote. |
+| SMTP_AUTH_METHOD           | no       | SMTP auth method to use, 'plain' is default value. MS Exchange might need 'login' auth method.|
 | MAIL_SERVER_URL         | Yes       | The root URL address of the actual sciNote server. This is used in sent emails to redirect user to the correct sciNote server URL. Defaults to `localhost`. |
 | **Sign-up process**     |           |             |
 | NEW_TEAM_ON_SIGNUP | No  | Enables the creation of new team on sign up. If set `false` no team will be created on sign up. Defaults to `true`. |
