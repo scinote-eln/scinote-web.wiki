@@ -178,6 +178,9 @@ The following table describes all available environmental variables for sciNote 
 | ENABLE_USER_REGISTRATION | No | Whether to publicly enable users to register/sign-up. Defaults to `true`. |
 | RECAPTCHA_SITE_KEY      | No*       | If using reCaptcha, this is the site key (see reCaptcha docs). |
 | RECAPTCHA_SECRET_KEY    | No*       | If using reCaptcha, this is the secret key (see reCaptcha docs). |
+| LINKEDIN_SIGNIN_ENABLED | No | Set to `true` if integrating with LinkedIn for OAuth sign in/sign up. Defaults to 'false'. |
+| LINKEDIN_KEY | No | If integrating with LinkedIn for Oauth sign in/sign up, the shared key. |
+| LINKEDIN_SECRET | No | If integrating with LinkedIn for Oauth sign in/sign up, the shared secret. |
 | **Office Online integration** | | |
 | WOPI_ENABLED | No | Whether to enable Office Online integration. Defaults to `false`. |
 | WOPI_TEST_ENABLED | No* | Whether to enable [testing](http://wopi.readthedocs.io/en/latest/build_test_ship/validator.html) of WOPI integration by opening `.wopitest` files. Defaults to `false`. |
