@@ -1,10 +1,10 @@
-We'd love to hear your feedback. *sciNote* was developed with the aim to be a collaborative open-source project, so please open new issues describing any bugs, feature requests or suggestions that you have.
+We'd love to hear your feedback. *SciNote* was developed with the aim to be a collaborative open-source project, so please open new issues describing any bugs, feature requests or suggestions that you have.
 
-> **DISCLAIMER: We firmly believe that our vision for the future of sciNote is the right one, therefore we reserve the right to accept OR reject any reported bugs and opened pull requests.**
+> **DISCLAIMER: We firmly believe that our vision for the future of SciNote is the right one, therefore we reserve the right to accept OR reject any reported bugs and opened pull requests.**
 
 ### Non code-related feedback
 
-This GitHub repository is a place to discuss *sciNote* source code. If you have any questions regarding usage of *sciNote*, tutorials, etc., please contact our support by sending an email to [info@scinote.net](mailto:info@scinote.net).
+This GitHub repository is a place to discuss *SciNote* source code. If you have any questions regarding usage of *SciNote*, tutorials, etc., please contact our support by sending an email to [info@scinote.net](mailto:info@scinote.net).
 
 If we receive a lot of similar feedback, we will try to provide better instructions / readme-s / tutorials.
 
@@ -40,13 +40,13 @@ In order to accept your pull request, we need you to submit a CLA. You only need
 
 ## Code style
 
-We keep sciNote's codebase consistent by using various code styling conventions. We want to keep this practice in the future, therefore all contributions should follow the below code styling rules provided by various linter configuration files:
+We keep SciNote's codebase consistent by using various code styling conventions. We want to keep this practice in the future, therefore all contributions should follow the below code styling rules provided by various linter configuration files:
 
 * `Ruby` - [RuboCop](http://batsov.com/rubocop/) - [.rubocop.yml](https://github.com/biosistemika/scinote-web/blob/master/.rubocop.yml).
 * `JavaScript` - [ESLint](http://eslint.org/) - [.eslintrc.json](https://github.com/biosistemika/scinote-web/blob/master/.eslintrc.json), [.jsbeautifyrc](https://github.com/biosistemika/scinote-web/blob/master/.jsbeautifyrc).
 * `Sass` - [scss-lint](https://github.com/brigade/scss-lint) - [.scss-lint.yml](https://github.com/biosistemika/scinote-web/blob/master/.scss-lint.yml).
 
-We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimetext.com/3) or [Vim](http://www.vim.org/) for sciNote development, but you can of course use anything to your liking.
+We suggest using [Atom](https://atom.io/), [SublimeText 3](https://www.sublimetext.com/3) or [Vim](http://www.vim.org/) for SciNote development, but you can of course use anything to your liking.
 
 You are encouraged to install the [EditorConfig](http://editorconfig.org) plugin for your text editor / IDE to make sure your editor is properly configured in terms of indentation style / level and file encoding.
 
