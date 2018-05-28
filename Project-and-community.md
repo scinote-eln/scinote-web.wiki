@@ -1,4 +1,4 @@
-The sciNote team works with the open source community to deliver sciNote, the open source scientific notebook. 
+The SciNote team works with the open source community to deliver SciNote, the open source scientific notebook. 
 
 ## Contributing
 
@@ -6,9 +6,9 @@ To get involved, share your ideas, and collaborate with us, head to our [Contrib
 
 ## Tell the world
 
-Using sciNote in your company? Add your site to our list!
+Using SciNote in your company? Add your site to our list!
 
-## Improve sciNote
+## Improve SciNote
 
 ## Issue reporting and feature requests
 
