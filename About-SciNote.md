@@ -1,6 +1,6 @@
-## What is sciNote
+## What is SciNote
 
-sciNote is an open source electronic lab notebook (ELN) specifically designed for life science students, researchers, laboratory managers and group leaders. It helps scientists to manage and organize their scientific data. sciNote can run on a cloud or be installed on a local server or computer. Every change within sciNote is timestamped, therefore all user activity can be seen and all data entries can be traceable. Users can upload different types of files such as `.txt`, `.xls`, `.jpeg`, `.pdf`, etc. and can easily make changes to them. All data is automatically backed up in sciNote and can be downloaded at anytime from anywhere. Since sciNote is compatible with smartphone and tablet, it can be used from anywhere and being on a cloud makes it a perfect tool for collaboration. sciNote users can choose freely who they want to assign to individual projects and which experiments or specific data they want to share with fellow colleagues. It is suitable for laboratories of any size, since it offers an unlimited number of users.
+SciNote is an open source electronic lab notebook (ELN) specifically designed for life science students, researchers, laboratory managers and group leaders. It helps scientists to manage and organize their scientific data. SciNote can run on a cloud or be installed on a local server or computer. Every change within SciNote is timestamped, therefore all user activity can be seen and all data entries can be traceable. Users can upload different types of files such as `.txt`, `.xls`, `.jpeg`, `.pdf`, etc. and can easily make changes to them. All data is automatically backed up in SciNote and can be downloaded at anytime from anywhere. Since SciNote is compatible with smartphone and tablet, it can be used from anywhere and being on a cloud makes it a perfect tool for collaboration. SciNote users can choose freely who they want to assign to individual projects and which experiments or specific data they want to share with fellow colleagues. It is suitable for laboratories of any size, since it offers an unlimited number of users.
 
 ![featured in title image](https://ksr-ugc.imgix.net/assets/005/019/224/70647bab6b41980e2a82b6e65798e166_original.png?w=680&fit=max&v=1449132795&auto=format&lossless=true&s=072888a0a43211cddae24c6dd975bc45)
 ![featured in  image](https://ksr-ugc.imgix.net/assets/005/085/008/e67e9aadaf2bca81a21f932f8c1e313e_original.png?w=680&fit=max&v=1450288291&auto=format&lossless=true&s=3de84d2bbab4b3cd595cdc383bca3ff5)
@@ -10,11 +10,11 @@ sciNote is an open source electronic lab notebook (ELN) specifically designed fo
 
 ## How it works
 
-sciNote is designed to be very intuitive so you can start using it immediately. It runs as a cloud application or you can install it locally. There is no limitation for the number of users so it is suitable for labs of any size. Everything you change in sciNote is time stamped, so full traceability is guaranteed. Here is how the main parts of the sciNote work:
+SciNote is designed to be very intuitive so you can start using it immediately. It runs as a cloud application or you can install it locally. There is no limitation for the number of users so it is suitable for labs of any size. Everything you change in SciNote is time stamped, so full traceability is guaranteed. Here is how the main parts of the SciNote work:
 
 ### Dashboard
 
-sciNote keeps your work organized in projects to which you can assign people, add tags and set due dates. Each project has tabs, where you can see the latest notifications, activities and comments from other participants.
+SciNote keeps your work organized in projects to which you can assign people, add tags and set due dates. Each project has tabs, where you can see the latest notifications, activities and comments from other participants.
 
 ![dashboard image](https://ksr-ugc.imgix.net/assets/004/890/305/a5ee821b272b5798653a76d0a738cb0f_original.png?w=680&fit=max&v=1447270383&auto=format&lossless=true&s=b9915afe4cacfcbb9075c8d256876403)
 
@@ -38,18 +38,18 @@ In the Results tab you can write down your observations, create and edit tables 
 
 ### Report
 
-Whether you want to export only a few results for a meeting or create a full project report, sciNote can make that for you in just a few clicks. Simply select experiments of interest, the content you want and the report will be created automatically. You can download your report as a PDF file or you can save it in sciNote to review and modify it later.
+Whether you want to export only a few results for a meeting or create a full project report, SciNote can make that for you in just a few clicks. Simply select experiments of interest, the content you want and the report will be created automatically. You can download your report as a PDF file or you can save it in SciNote to review and modify it later.
 
 ![report image](https://ksr-ugc.imgix.net/assets/004/890/399/0774b3981333c098914a5c3ca9509d97_original.png?w=680&fit=max&v=1447271217&auto=format&lossless=true&s=71b8286c999260846918b984008c508a)
 
 ### Keyword search
 
-sciNote has a powerful keyword search function, that searches through all of your projects, including content of the attached files.
+SciNote has a powerful keyword search function, that searches through all of your projects, including content of the attached files.
 
 ## Tutorials
 
-Watch short video tutorials that take you step by step through sciNote features and demonstrate how sciNote works: http://scinote.net/product/tutorials/.
+Watch short video tutorials that take you step by step through SciNote features and demonstrate how SciNote works: http://scinote.net/product/tutorials/.
 
 ## More information
 
-For more informations please visit [sciNote website](http://scinote.net/).
+For more informations please visit [SciNote website](http://scinote.net/).
