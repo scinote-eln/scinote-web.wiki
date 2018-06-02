@@ -6,7 +6,7 @@
   * [More information](about-scinote#more-information)
 * [Setup guide](setup-guide)
   * [Build & run](setup-guide#build-&-run)
-  * [Environmental variables](setup-guide#environmental-variables)
+  * [Environmental variables](Environmental-variables)
   * [Production mode (in Docker containers)](setup-guide#production-mode-in-docker-containers)
   * [Rake tasks](setup-guide#rake-tasks)
   * [Mailer](setup-guide#mailer)
