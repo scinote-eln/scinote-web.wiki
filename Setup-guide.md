@@ -1,18 +1,18 @@
 ## Build & run
 
-For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run](Build-&-run) section.
+For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run section](Build-&-run).
 
 ## Environmental variables
 
-SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables](Environmental-variables) section.
+SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables section](Environmental-variables).
 
 ## Production mode (in Docker containers)
 
-To run SciNote in production mode (in Docker containers), visit the [Production mode](Production-mode) section.
+To run SciNote in production mode (in Docker containers), visit the [Production mode section](Production-mode).
 
 ## Rake/rails tasks
 
-SciNote server uses `rake`/`rails` tasks for various operations. For details regarding `rake`/`rails` tasks, when to run them and how to set them up, visit the [Rake/rails tasks](Rake-rails-tasks) section.
+SciNote server uses `rake`/`rails` tasks for various operations. For details regarding `rake`/`rails` tasks, when to run them and how to set them up, visit the [Rake/rails tasks section](Rake-rails-tasks).
 
 ## Mailer
 
@@ -28,4 +28,4 @@ It's fairly simple to deploy SciNote onto [Heroku](https://www.heroku.com/). See
 
 ## Testing
 
-In current version, only *model* tests are implemented for SciNote. To execute them, call `rails test:models`.
+There is an automated test suite available for SciNote. See [Testing section](Testing) for details.
