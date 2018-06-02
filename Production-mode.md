@@ -7,7 +7,7 @@ New functionality for running in production mode was introduced with SciNote ver
 * docker engine (version 1.12.0+),
 * docker-compose (version 1.6.0+).
 
-You'll also need to set environment variables in `production.env` file; variables are the same as described in [Environmental variables section](../Environmental-variables), the only differences are:
+You'll also need to set environment variables in `production.env` file; variables are the same as described in [environmental variables section](Environmental-variables), the only differences are:
 
 * format of records is changed - use `KEY=VALUE` record format;
 * you should set `DATABASE_URL=postgresql://postgres@db/scinote_production` without quotation marks.
