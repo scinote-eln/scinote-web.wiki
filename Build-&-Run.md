@@ -1,5 +1,3 @@
-# Build & run
-
 SciNote is developed in [Ruby on Rails](http://rubyonrails.org/). It also makes use of [Docker](https://www.docker.com/) technology, so the easiest way to run it is inside Docker containers.
 
 ### Prerequisites
