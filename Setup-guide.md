@@ -1,6 +1,6 @@
 ## Build & run
 
-For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run](../Build-&-run) section.
+For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run](Build-&-run) section.
 
 ## Environmental variables
 
