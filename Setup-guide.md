@@ -16,7 +16,7 @@ SciNote server uses `rake`/`rails` tasks for various operations. For details reg
 
 ## Mailer
 
-SciNote needs a configured SMTP mail server to work properly. See [environmental variables](../Environmental-variables) for configuration of the mailer.
+SciNote needs a configured SMTP mail server to work properly. See [environmental variables](Environmental-variables) for configuration of the mailer.
 
 ## Office Online integration
 
