@@ -12,7 +12,7 @@ To run SciNote in production mode (in Docker containers), visit the [Production 
 
 ## Rake/rails tasks
 
-SciNote server uses `rake`/`rails` tasks for various operations. For details regarding `rake`/`rails` tasks, when to run them and how to set them up, visit the [Rake/rails tasks section](Rake-rails-tasks).
+SciNote server uses `rake`/`rails` tasks for various operations. For details regarding `rake`/`rails` tasks, when to run them and how to set them up, visit the [Rake tasks section](Rake-tasks).
 
 ## Mailer
 
