@@ -1,4 +1,45 @@
-The following table describes all available environmental variables for SciNote server.
+SciNote reads configuration parameters from system environment parameters. On production servers, this can simply be system environmental variables, while for development, a file `config/application.yml` can be created to specify those variables.
+
+Below is an example `application.yml` file, which should get the server running; for full reference, check the dedicated section below to see all available variables.
+
+```yml
+# Secrets
+SECRET_KEY_BASE: "<<secret_key_base>>"
+PAPERCLIP_HASH_SECRET: "<<paperclip_hash_secret>>"
+
+# File storage
+
+# For local file storage
+PAPERCLIP_STORAGE: "filesystem"
+
+# For S3 file storage
+#PAPERCLIP_STORAGE: "s3"
+#AWS_ACCESS_KEY_ID: ""
+#AWS_REGION: ""
+#AWS_SECRET_ACCESS_KEY: ""
+#S3_BUCKET: ""
+#S3_HOST_NAME: ""
+
+# Mailer settings
+MAIL_FROM: "Example SciNote Assistant <assistant@yourdomain.com>"
+MAIL_REPLYTO: "Example SciNote Assistant <assistant@yourdomain.com>"
+SMTP_ADDRESS: "your.yoursmtp.com"
+SMTP_PORT: "25"
+SMTP_DOMAIN: "yoursmtp.com"
+SMTP_USERNAME: "user@yoursmtp.com"
+SMTP_PASSWORD: "<<smtp_password>>"
+SMTP_AUTH_METHOD: "plain"
+MAIL_SERVER_URL: "scinote.yourdomain.com"
+
+# Sign-up process
+NEW_TEAM_ON_SIGNUP: "true"
+ENABLE_EMAIL_CONFIRMATIONS: "false"
+ENABLE_USER_REGISTRATION: "true"
+```
+
+---
+
+The following section describes all available environmental variables for SciNote server.
 
 ### General
 
