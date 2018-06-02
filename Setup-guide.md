@@ -4,7 +4,7 @@ For instructions on how to build & run SciNote - including minimal **quick-start
 
 ## Environmental variables
 
-SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables](../Environmental-variables) section.
+SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables](Environmental-variables) section.
 
 ## Production mode (in Docker containers)
 
