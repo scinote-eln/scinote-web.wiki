@@ -24,7 +24,7 @@ SciNote can be integrated with an Office Online Server to enable viewing and edi
 
 ## Heroku
 
-It's fairly simple to deploy SciNote onto [Heroku](https://www.heroku.com/). See the [Heroku](Heroku) section for details.
+It's fairly simple to deploy SciNote onto [Heroku](https://www.heroku.com/). See the [Heroku section](Heroku) for details.
 
 ## Testing
 
