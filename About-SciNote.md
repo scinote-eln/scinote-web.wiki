@@ -48,7 +48,7 @@ SciNote has a powerful keyword search function, that searches through all of you
 
 ## Tutorials
 
-Watch short video tutorials that take you step by step through SciNote features and demonstrate how SciNote works: http://scinote.net/product/tutorials/.
+Watch short video tutorials that take you step by step through SciNote features and demonstrate how SciNote works on [Tutorials](http://scinote.net/tutorials/) page of SciNote website.
 
 ## More information
 
