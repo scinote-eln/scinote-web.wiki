@@ -118,6 +118,14 @@ The following section describes all available environmental variables for SciNot
 | DELAYED_WORKER_READ_AHEAD | No | The defaults behavior is to read 10 jobs from the queue when finding an available job. You can configure this by setting. |
 | DELAYED_WORKER_DEFAULT_QUEUE_NAME | No | Set the default queue name |
 
+### API
+
+| Variable                | Mandatory | Description |
+|-------------------------|-----------|-------------|
+| CORE_API_SIGN_ALG | No | Signatures algorithm for API token exchange. Defaults to `HS256`. |
+| CORE_API_TOKEN_TTL | No | Time to live of API tokens. Defaults to `30.minutes`. |
+| CORE_API_TOKEN_ISS | No | Issuer for API token exchange. Defaults to `'SciNote'`. |
+
 ### Miscellaneous
 
 | Variable                | Mandatory | Description |
