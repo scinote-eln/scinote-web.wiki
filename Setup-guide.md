@@ -2,13 +2,13 @@
 
 For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run section](Build-&-run).
 
+## Production mode
+
+To host SciNote on a server, and run it in production mode (in Docker containers), visit the [Production mode section](Production-mode).
+
 ## Environmental variables
 
 SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables section](Environmental-variables).
-
-## Production mode (in Docker containers)
-
-To run SciNote in production mode (in Docker containers), visit the [Production mode section](Production-mode).
 
 ## Rake/rails tasks
 
