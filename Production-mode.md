@@ -1,46 +1,90 @@
 SciNote can be run in production mode using Docker containers.
 
-### Running server in production mode
+* If setting up a new SciNote server, where SciNote version > `1.10.0`, see [this section](#user-content-running-server-in-production-mode);
+* if updating from an old version of SciNote (< `1.10.0`), onto version > `1.10.0`, see [this section](#user-content-migrating-old-versions-of-scinote-to-production-mode);
+* if updating SciNote version after `1.10.0`, see [this section](#user-content-updating-scinote-installation-running-in-production-mode).
 
-New functionality for running in production mode was introduced with SciNote version 1.10.0. In order to run SciNote application in production inside Docker you'll need the following:
+# Table of Contents
 
-* docker engine (version 1.12.0+),
-* docker-compose (version 1.6.0+).
+* [Prerequisites](#user-content-prerequisites)
+* [Running server in production mode](#user-content-running-server-in-production-mode)
+* [Docker containers breakdown](#user-content-docker-containers-breakdown)
+* [Migrating old versions of SciNote to production mode](#user-content-migrating-old-versions-of-scinote-to-production-mode)
+* [Updating SciNote installation running in production mode](#user-content-updating-scinote-installation-running-in-production-mode)
 
-You'll also need to set environment variables in `production.env` file; variables are the same as described in [environmental variables section](Environmental-variables), the only differences are:
+## Prerequisites
 
-* format of records is changed - use `KEY=VALUE` record format;
-* you should set `DATABASE_URL=postgresql://postgres@db/scinote_production` without quotation marks.
+It is *strongly* suggested to first read [Build & run section](../Build-&-run) before setting up SciNote server in production mode, as various details about how SciNote is deployed (mainly about Docker containers) are explained there.
 
-The mentioned variable is used to configure database connection and by default it contains credentials to connect to the PostgreSQL database inside `db` container; you will need to change this variable if you decide to use another DB or set password for default db user.
+## Running server in production mode
 
-You can generate default (minimal) `production.env` file with the following command: `make config-production`. This command will also generate `SECRET_KEY_BASE` and `PAPERCLIP_HASH_SECRET` variables automatically.
+New functionality for running in production mode was introduced with SciNote version `1.10.0`. In order to run SciNote application in production inside Docker following 2 requirements are needed:
 
-After setting all the required variables you need to build the Docker image with `make docker-production`; this command will install all needed Gems and precompile assets.
+* Docker engine (version `1.12.0+`),
+* `docker-compose` (version `1.6.0+`).
 
-When the above build is finished, database needs to be initialized (if you're performing a new install). This can be done by running `make database-production`. This will initialize the database and start a running process; the database will be hosted in the `scinote_db_production` container. This container is configured to keep all database files in the persistent Docker volume named `scinote_production_postgres`, which is (by default) placed in `/var/lib/docker/volumes` of the host system.
+### Step 1: Set environmental variables
 
-There is also another persistent Docker volume called `scinote_production_files`; this container is used for storing generated and uploaded files if you configure local file storage.
+Production mode SciNote server requires that the environment variables are specified in `production.env` file, located in the root application directory. Variables should follow the same requirements as specified in [environmental variables section](../Environmental-variables), the only two differences are:
 
-All these volumes will be kept safe in case you delete your Docker containers. Running `docker rm` with `-v` flag, however, will also delete these volumes (same thing happens if you run `docker-compose down` with `-v` flag).
+* format of entries in `production.env` file is different: use `KEY=VALUE` format;
+* `DATABASE_URL=postgresql://postgres@db/scinote_production` should be set without quotation marks.
 
-Background jobs worker will be running in another separate container called `scinote_jobs_production`.
+The `DATABASE_URL` variable is used to configure database connection and by default it contains credentials to connect to the PostgreSQL database inside `db` container; if using some other database not inside default SciNote Docker container, or if password for default database user is changed, this variable should be updated accordingly.
 
-Now (finally), you can start SciNote with the following command: `docker-compose -f ./docker-compose.production.yml up`. Or you can use `docker-compose -f ./docker-compose.production.yml up -d` to start the server in background mode. Please consult `docker-compose` documentation for the rest of supported commands.
+Minimal default `production.env` file can be generated with the following command: `make config-production`. This command will also generate `SECRET_KEY_BASE` and `PAPERCLIP_HASH_SECRET` variables automatically.
+
+### Step 2: Build Docker images
+
+After setting all the required variables in the `production.env` file, Docker images can be built. This can be done by running the command `make docker-production`; this command will install all required Gems, and precompile assets.
+
+### Step 3: Initialize database (when performing new install)
+
+Once the above command finishes, database needs to be initialized (if you're performing a new install). This can be done by running `make database-production`. This command will initialize the database and start a running process.
+
+> **Details:** the database is hosted in the `scinote_db_production` container. This container is configured to keep all database files in the persistent Docker volume named `scinote_production_postgres`, which is (by default) placed in `/var/lib/docker/volumes` of the host system.
+
+### Step 4: Start-up the server
+
+To start SciNote server in production mode, invoke the following command:
+
+* `docker-compose -f ./docker-compose.production.yml up`
+* (or alternatively, use `docker-compose -f ./docker-compose.production.yml up -d` to start the server in background mode).
+
+Please consult `docker-compose` documentation for the rest of supported commands.
+
+### Summary
 
 In short, the sequence of commands to setup SciNote (for fresh install) would be:
 
 ```bash
 make config-production
+# (set env. variables)
 make docker-production
 make database-production
 
 docker-compose -f ./docker-compose.production.yml up
 ```
 
-### Migrating to new production setup
+## Docker containers breakdown
 
-If you are using some old/custom setup, and want to switch to production mode which was introduced in version 1.10.0 (see above), you will need to perform the following steps before updating the application files.
+Production SciNote server is using the following containers to operate:
+
+* Persistent:
+  * `scinote_production_postgres` hosts all database engine files, and is placed by default into `/var/lib/docker/volumes` folder on the host system;
+  * `scinote_production_files` stores all generated & uploaded files when SciNote is configured to use local filesystem for storage (`PAPERCLIP_STORAGE` is set to `'filesystem'`);
+* Non-persistent:
+  * `scinote_db_production` hosts the database engine process;
+  * `scinote_jobs_production` hosts the background worker process;
+  * `scinote_web_production` hosts the web application process.
+
+All persistent volumes will be kept safe in case you delete your Docker containers. 
+
+> **WARNING!** Running `docker rm` with `-v` flag, however, will also delete these volumes (same thing happens if you run `docker-compose down` with `-v` flag).
+
+## Migrating old versions of SciNote to production mode
+
+If you are using some old/custom setup, and want to switch to production mode which was introduced in version `1.10.0` (see above), you will need to perform the following steps before updating the application files.
 
 **1. Migrate database data**
 
@@ -58,9 +102,9 @@ Don't forget to migrate ENV variables from `config/application.yml` into `produc
 
 **4. Update source files**
 
-After all of the above steps are done, you can finally update application files and run DB migrations as described [here](#upgrading-scinote-installation-running-in-production-mode).
+After all of the above steps are done, you can finally update application files and run DB migrations as described [here](#updating-scinote-installation-running-in-production-mode).
 
-### Upgrading SciNote installation running in production mode
+## Updating SciNote installation running in production mode
 
 After downloading the new version of SciNote application files, the following needs to be done to upgrade a running SciNote instance running in production Docker mode.
 
