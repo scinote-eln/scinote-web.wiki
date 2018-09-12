@@ -8,19 +8,19 @@ SciNote is developed in [Ruby on Rails](http://rubyonrails.org/). It also makes 
 
 ### Quick start
 
-The following are minimal steps needed to start SciNote in development environment:
+The following are minimal steps needed to start SciNote in **development environment**:
 
 1. Clone this Git repository onto your development machine.
-2. Create a file `config/application.yml`. Populate it with mandatory environmental variables (see [environmental variables](Environmental-variables)).
+2. Create a file `config/application.yml`. Populate it with mandatory environmental variables (see [environmental variables](../Environmental-variables)).
 3. In SciNote folder, run the following command: `make docker`. This can take a while, since Docker must first pull an image from the Internet, and then also install all neccesary Gems required by SciNote.
 4. Once the Docker image is created, run `make run` command. This will install all the required Gems, and spin-off a (not-yet-working) server.
 4. Once all Gems are installed, and server starts, stop it (`Ctrl + C`). Run `make cli` command. Once inside the running Docker container, run the following commands: `rails db:drop` - `rails db:create` - `rails db:migrate` - `rails db:seed`. This should initialize the database and fill it with (very minimal) seed data.
 5. Exit the Docker container by typing `exit`.
 6. To start the server, run command `make run`. Wait until the server starts listening on port `3000`.
 7. Inside another CLI window (also from SciNote folder), run command `make worker`. This command should start the background worker process which is used by SciNote for a lot of demanding tasks.
-8. Open your favourite browser and navigate to [`http://localhost:3000`](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) (or account set up using [environmental variables](Environmental-variables)) to login, or sign up for a new account.
+8. Open your favourite browser and navigate to [`http://localhost:3000`](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) (or account set up using [environmental variables](../Environmental-variables)) to login, or sign up for a new account.
 
-If you need to run server in production please check [this section](Production-mode).
+If you need to run server in production please check [this section](../Production-mode).
 
 ### OS-specific Install Instructions
 
@@ -56,13 +56,14 @@ On Windows 10, you can use [Docker for Windows](https://docs.docker.com/docker-f
 
 ### Docker structure
 
-**For version 1.10.0 and later**
+**For SciNote versions 1.10.0 and later**
+
 When starting SciNote application in development mode it runs in a Docker container called `scinote_web_development`, which uses volume `scinote_development_files` for storing uploaded files and `scinote_development_bundler` for storing program dependencies. The database runs in a separate container, called `scinote_db_development`. This database container makes use of a persistent volume called `scinote_development_postgres` for storing database files.
 
-**For versions prior to 1.10.0**
+**For SciNote versions prior to 1.10.0**
 The main SciNote application runs in a Docker container called `web`. The database runs in a separate container, called `db`. This database container makes use of a special, persistent container called `dbdata`.
 
-For running application in production please check this [section](Production-mode).
+For running application in production please check this [section](../Production-mode).
 
 ### Commands
 
