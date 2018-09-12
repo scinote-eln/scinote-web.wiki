@@ -1,12 +1,25 @@
+### Table of Contents
+
+* [Introduction](#user-content-introduction)
+* [Prerequisites](#user-content-prerequisites)
+* [Quick start](#user-content-quick-start)
+* [OS-specific Install Instructions](#user-content-os-specific-install-instructions)
+* [Docker structure](#user-content-docker-structure)
+* [`make ` commands](#user-content-make-commands)
+
+---
+
+## Introduction
+
 SciNote is developed in [Ruby on Rails](http://rubyonrails.org/). It also makes use of [Docker](https://www.docker.com/) technology, so the easiest way to run it is inside Docker containers.
 
-### Prerequisites
+## Prerequisites
 
 * `make`,
 * [Docker](https://www.docker.com/),
 * [docker-compose](https://github.com/docker/compose).
 
-### Quick start
+## Quick start
 
 The following are minimal steps needed to start SciNote in **development environment**:
 
@@ -22,15 +35,15 @@ The following are minimal steps needed to start SciNote in **development environ
 
 If you need to run server in production please check [this section](../Production-mode).
 
-### OS-specific Install Instructions
+## OS-specific Install Instructions
 
-**Debian**
+### Debian
 
 1. Install Docker and add user `1000` to the docker group as described [here](https://docs.docker.com/engine/installation/linux/debian/).
 2. Install Docker Compose as described [here](https://docs.docker.com/compose/install/).
 3. Follow [Quick Start Guide](#user-content-quick-start) above as user `1000`.
 
-**Mac OS X**
+### Mac OS X
 
 1. Install command line developer tools (there are many resources online, like [this](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)).
 2. Install Docker Toolbox as described [here](https://docs.docker.com/mac/step_one/).
@@ -40,11 +53,11 @@ If you need to run server in production please check [this section](../Productio
 6. Follow the [Quick Start Guide](#user-content-quick-start) above.
 7. When opening SciNote in browser, instead of navigating to `localhost:3000`, navigate to `<docker-machine-ip>:3000` (you can get the docker machine IP by running command `docker-machine ip default`).
 
-**Windows XP, Vista, 7, 8**
+### Windows XP, Vista, 7, 8
 
 There is currently no good way to deploy SciNote onto older Windows operating systems. You can run SciNote inside [Docker Machine](https://docs.docker.com/machine/overview/) - the trouble is that Docker Machine is basically a lightweight Linux [VirtualBox](www.virtualbox.org) VM inside which Docker runs, and is very slow (due to nested virtualization), as well as having problems with file system mounting.
 
-**Windows 10**
+### Windows 10
 
 On Windows 10, you can use [Docker for Windows](https://docs.docker.com/docker-for-windows/) - this will install Docker inside a Hyper-V container, which is much faster than Docker Machine. We still suggest to ramp-up the VM's memory to at least 4GB though (right click Docker icon in Windows taskbar -> `Settings...` -> `Advanced`).
 
@@ -54,7 +67,7 @@ On Windows 10, you can use [Docker for Windows](https://docs.docker.com/docker-f
 
 > **Important!** As of right now, SciNote does not provide any Windows `make` script (Linux `make` command will not work on Windows), therefore you need to call docker-compose commands directly. See [Makefile](https://github.com/biosistemika/scinote-web/blob/master/Makefile) to inspect which docker-compose calls `make` commands execute.
 
-### Docker structure
+## Docker structure
 
 **For SciNote versions 1.10.0 and later**
 
@@ -65,7 +78,7 @@ The main SciNote application runs in a Docker container called `web`. The databa
 
 For running application in production please check this [section](../Production-mode).
 
-### Commands
+## `make` commands
 
 Call `make` commands to build Docker images and build Rails environment, including database.
 
