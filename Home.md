@@ -2,7 +2,7 @@
 
 Welcome to the [**SciNote** - open source electronic lab notebook](http://scinote.net/) ([ELN](https://en.wikipedia.org/wiki/Electronic_lab_notebook)), developed and maintained by SciNote LLC.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the SciNote project. For other information please visit [SciNote website](http://scinote.net/).
+This wiki is the main source of documentation for **developers** & **administrators** working with (or contributing to) the SciNote project. For other information please visit [SciNote website](http://scinote.net/).
 
 ## Contents
 
