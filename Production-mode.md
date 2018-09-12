@@ -1,16 +1,21 @@
-SciNote can be run in production mode using Docker containers.
+### Table of Contents
 
-* If setting up a new SciNote server, where SciNote version > `1.10.0`, see [this section](#user-content-running-server-in-production-mode);
-* if updating from an old version of SciNote (< `1.10.0`), onto version > `1.10.0`, see [this section](#user-content-migrating-old-versions-of-scinote-to-production-mode);
-* if updating SciNote version after `1.10.0`, see [this section](#user-content-updating-scinote-installation-running-in-production-mode).
-
-# Table of Contents
-
+* [Introduction](#user-content-introduction)
 * [Prerequisites](#user-content-prerequisites)
 * [Running server in production mode](#user-content-running-server-in-production-mode)
 * [Docker containers breakdown](#user-content-docker-containers-breakdown)
 * [Migrating old versions of SciNote to production mode](#user-content-migrating-old-versions-of-scinote-to-production-mode)
 * [Updating SciNote installation running in production mode](#user-content-updating-scinote-installation-running-in-production-mode)
+
+---
+
+## Introduction
+
+SciNote can be run in production mode using Docker containers.
+
+* If setting up a new SciNote server, where SciNote version > `1.10.0`, see [this section](#user-content-running-server-in-production-mode);
+* if updating from an old version of SciNote (< `1.10.0`), onto version > `1.10.0`, see [this section](#user-content-migrating-old-versions-of-scinote-to-production-mode);
+* if updating SciNote version after `1.10.0`, see [this section](#user-content-updating-scinote-installation-running-in-production-mode).
 
 ## Prerequisites
 
