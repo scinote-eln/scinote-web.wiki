@@ -19,7 +19,7 @@ SciNote can be run in production mode using Docker containers.
 
 ## Prerequisites
 
-It is *strongly* suggested to first read [Build & run section](../Build-&-run) before setting up SciNote server in production mode, as various details about how SciNote is deployed (mainly about Docker containers) are explained there.
+It is *strongly* suggested to first read [Build & run section](Build-&-run) before setting up SciNote server in production mode, as various details about how SciNote is deployed (mainly about Docker containers) are explained there.
 
 ## Running server in production mode
 
@@ -30,7 +30,7 @@ New functionality for running in production mode was introduced with SciNote ver
 
 ### Step 1: Set environmental variables
 
-Production mode SciNote server requires that the environment variables are specified in `production.env` file, located in the root application directory. Variables should follow the same requirements as specified in [environmental variables section](../Environmental-variables), the only two differences are:
+Production mode SciNote server requires that the environment variables are specified in `production.env` file, located in the root application directory. Variables should follow the same requirements as specified in [environmental variables section](Environmental-variables), the only two differences are:
 
 * format of entries in `production.env` file is different: use `KEY=VALUE` format;
 * `DATABASE_URL=postgresql://postgres@db/scinote_production` should be set without quotation marks.
