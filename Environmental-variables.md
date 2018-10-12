@@ -131,5 +131,6 @@ The following section describes all available environmental variables for SciNot
 | Variable                | Mandatory | Description |
 |-------------------------|-----------|-------------|
 | REPOSITORIES_LIMIT | No | The maximum number of Inventories allowed per team. Defaults to `5`. |
+| EXPORT_ALL_LIMIT_24_HOURS | No | The maximum number of project exports allowed per user per day. Defaults to `3`. |
 | TRUSTED_IP | No | If using `better errors` gem in development mode, this should be set to local IP (e.g. `'172.17.0.1'`). |
 | NEW_RELIC_LICENSE_KEY | No | [New Relic](https://newrelic.com/) code metrics license key, in case you want to log code metrics with New Relic service. |
