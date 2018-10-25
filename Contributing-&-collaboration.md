@@ -4,7 +4,7 @@ We'd love to hear your feedback. *SciNote* was developed with the aim to be a co
 
 ### Non code-related feedback
 
-This GitHub repository is a place to discuss *SciNote* source code. If you have any questions regarding usage of *SciNote*, tutorials, etc., please contact our support by sending an email to [info@scinote.net](mailto:info@scinote.net).
+This GitHub repository is a place to discuss *SciNote* source code. If you have any questions regarding usage of *SciNote*, tutorials, etc., please contact our support by sending an email to [support@scinote.net](mailto:support@scinote.net).
 
 If we receive a lot of similar feedback, we will try to provide better instructions / readme-s / tutorials.
 
