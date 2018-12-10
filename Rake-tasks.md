@@ -52,6 +52,7 @@ There are various temporary files that are generated in scope of normal SciNote 
 * Execute `rails data:clean_temp_files` to remove all temporary files generated from imports;
 * execute `rails exportable_items:cleanup`, to remove all exportable items that are past their availability;
 * execute `rails tiny_mce_asset:remove_obsolete_images` to remove all TinyMCE images which were uploaded into SciNote, but their result/step/... was not saved at the end.
+* execute `rails doorkeeper:db:cleanup` to remove tokens that are expired according to the configured TTL in `Doorkeeper.configuration.access_token_expires_in`. By default Doorkeeper is retaining expired and revoked access tokens and grants.
 
 In a similar fashion, users that were either invited, or registered (while having "confirm registrations" flag on), but never confirmed their registration, can safely be deleted after a period of time. Execute `rails data:clean_unconfirmed_users` to remove all such users.
 
