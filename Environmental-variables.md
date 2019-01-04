@@ -122,7 +122,7 @@ The following section describes all available environmental variables for SciNot
 
 | Variable                | Mandatory | Description |
 |-------------------------|-----------|-------------|
-| CORE_API_V1_PREVIEW | No | Whether to enable V1 API or not. Defaults to `false`. |
+| CORE_API_V1_ENABLED | No | Whether to enable V1 API or not. Defaults to `false`. |
 | CORE_API_RATE_LIMIT | No | How many requests per minute are allowed on API, before middleware throttles them. Defaults to `1000`. |
 | CORE_API_SIGN_ALG | No | Signatures algorithm for API token exchange. Defaults to `HS256`. |
 | CORE_API_TOKEN_TTL | No | Time to live of API tokens. Defaults to `30.minutes`. |
