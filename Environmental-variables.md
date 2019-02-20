@@ -140,3 +140,5 @@ The following section describes all available environmental variables for SciNot
 | TRUSTED_IP | No | If using `better errors` gem in development mode, this should be set to local IP (e.g. `'172.17.0.1'`). |
 | NEW_RELIC_LICENSE_KEY | No | [New Relic](https://newrelic.com/) code metrics license key, in case you want to log code metrics with New Relic service. |
 | NO_TIKA_SERVER | No | Prevents Apache Tika text extractor from running as a daemon |
+| SYSTEM_NOTIFICATIONS_URI | No | The URI endpoint of the service to retrieve system notifications from. |
+| SYSTEM_NOTIFICATIONS_CHANNEL | No | The channel from which to retrieve system notifications. |
