@@ -101,7 +101,7 @@ The following section describes all available environmental variables for SciNot
 | Variable                | Mandatory | Description |
 |-------------------------|-----------|-------------|
 | WOPI_ENABLED | No | Whether to enable Office Online integration. Defaults to `false`. |
-| WOPI_TEST_ENABLED | No* | Whether to enable [testing](http://wopi.readthedocs.io/en/latest/build_test_ship/validator.html) of WOPI integration by opening `.wopitest` files. Defaults to `false`. |
+| WOPI_TEST_ENABLED | No* | If using WOPI, whether to enable [testing](http://wopi.readthedocs.io/en/latest/build_test_ship/validator.html) of WOPI integration by opening `.wopitest` files. Defaults to `false`. |
 | WOPI_DISCOVERY_URL | No* | If using WOPI, this is the [discovery URL](http://wopi.readthedocs.io/en/latest/discovery.html) provided by Microsoft. |
 | WOPI_ENDPOINT_URL | No* | If using WOPI, this is the endpoint URL on which the WOPI API will be available. |
 | WOPI_BREADCRUMBS_HOST | No* | If using WOPI, this is the URL of SciNote server to be reachable from Microsoft Office Online. |
