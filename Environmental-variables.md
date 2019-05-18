@@ -106,8 +106,8 @@ The following section describes all available environmental variables for SciNot
 | WOPI_ENDPOINT_URL | No* | If using WOPI, this is the endpoint URL on which the WOPI API will be available. |
 | USER_SUBDOMAIN | No* | If using WOPI, the only subdomain that will be allowed to access all non-WOPI routes. |
 | WOPI_SUBDOMAIN | No* | If using WOPI, the WOPI subdomain. |
-| WOPI_BUSINESS_USERS | No* | If using WOPI, whether the users are business users or not. |
 | WOPI_USER_HOST | No* | If using WOPI, the user host URL/domain. |
+| WOPI_BUSINESS_USERS | No | If using WOPI, whether the users are business users or not. Defaults to `false`. |
 
 ### Delayed worker
 
