@@ -2,9 +2,9 @@
 
 ## What is SciNote?
 
-SciNote is a top-rated platform for researchers in academia or industry, who need electronic lab notebook, inventory management and project management functionalities.
+SciNote is a top-rated platform for researchers in academia or industry who need electronic lab notebook, inventory management and project management functionalities.
 
-For more information, visit the [SciNote website](https://scinote.net/).
+For more information, visit the official [SciNote website](https://scinote.net/).
 
 ## What can you do in SciNote?
 

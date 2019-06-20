@@ -1,16 +1,20 @@
-## Build & run
+## Technical overview
+
+To view the technical overview of SciNote, its architectural components, and everything related to containerization, visit [Technical overview section](Technical-overview).
+
+## Build & run (development mode)
 
 For instructions on how to build & run SciNote - including minimal **quick-start** setup - visit [Build & run section](Build-&-run).
-
-## Production mode
-
-To host SciNote on a server, and run it in production mode (in Docker containers), visit the [Production mode section](Production-mode).
 
 ## Environmental variables
 
 SciNote is configured using environmental variables. To see list of available variables, and a minimal `application.yml` file, visit [Environmental variables section](Environmental-variables).
 
-## Rake/rails tasks
+## Production mode
+
+To host SciNote on a server, and run it in production mode (in Docker containers), visit the [Production mode section](Production-mode).
+
+## Rake tasks
 
 SciNote server uses `rake`/`rails` tasks for various operations. For details regarding `rake`/`rails` tasks, when to run them and how to set them up, visit the [Rake tasks section](Rake-tasks).
 
