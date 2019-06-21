@@ -41,7 +41,7 @@ SciNote relies heavily on [Docker](https://www.docker.com/) containers to separa
 The following separate containers are employed on a running SciNote server:
 
 1. Database data container **(persistent)** hosts all database engine files, and is placed by default into `/var/lib/docker/volumes` folder on the host system;
-2. Files container **(persistent)** stores all generated & uploaded files when SciNote is configured to use local filesystem for storage (`PAPERCLIP_STORAGE` is set to `'filesystem'`);
+2. Files container **(persistent)** stores all generated & uploaded files when SciNote is configured to use local filesystem for storage (`PAPERCLIP_STORAGE` is set to `'filesystem'`); it is mapped to the `public/system` folder within the SciNote root folder;
 3. Database engine container (non-persistent) hosts the database engine process;
 4. Job worker container (non-persistent) hosts the background worker process;
 5. Web worker container (non-persistent) hosts the web application process.

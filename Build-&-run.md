@@ -1,80 +1,132 @@
 ### Table of Contents
 
 * [Introduction](#user-content-introduction)
-* [Prerequisites](#user-content-prerequisites)
 * [Quick start](#user-content-quick-start)
-* [OS-specific Install Instructions](#user-content-os-specific-install-instructions)
-* [Docker structure](#user-content-docker-structure)
+* [Docker containers](#user-content-docker-containers)
 
 ---
 
 ## Introduction
 
-Before setting up SciNote server, it is advised to
+Before setting up SciNote server, you are advised to read the [Technical overview section](Technical-overview) to get a general idea about the SciNote architecture, and what are the options for setting up SciNote.
 
-## Prerequisites
+### Development mode
 
-* `make`,
-* [Docker](https://www.docker.com/),
-* [docker-compose](https://github.com/docker/compose).
+> This section describes the setup of SciNote server in **development mode**. If you want to setup SciNote server in a production mode, please visit the [Production mode section](Production-mode).
+
+### Prerequisites
+
+Please make sure to also read the [Prerequisites section](Technical-overview#user-content-prerequisites) before proceeding with the SciNote setup below.
 
 ## Quick start
 
-The following are minimal steps needed to start SciNote in **development environment**:
+_Assuming the prerequisites are met_, the following are the minimal steps neccesary to start SciNote server in development mode:
 
-1. Clone this Git repository onto your development machine.
-2. Create a file `config/application.yml`. Populate it with mandatory environmental variables (see [environmental variables](Environmental-variables)).
-3. In SciNote folder, run the following command: `make docker`. This can take a while, since Docker must first pull an image from the Internet, and then also install all neccesary Gems required by SciNote.
-4. Once the Docker image is created, run `make run` command. This will install all the required Gems, and spin-off a (not-yet-working) server.
-4. Once all Gems are installed, and server starts, stop it (`Ctrl + C`). Run `make cli` command. Once inside the running Docker container, run the following commands: `rails db:drop` - `rails db:create` - `rails db:migrate` - `rails db:seed`. This should initialize the database and fill it with (very minimal) seed data.
-5. (still inside the docker container) run `yarn`
-6. (still inside the docker container) run `rails webpacker:compile`
-7. Exit the Docker container by typing `exit`.
-8. To start the server, run command `make run`. Wait until the server starts listening on port `3000`.
-9. Inside another CLI window (also from SciNote folder), run command `make worker`. This command should start the background worker process which is used by SciNote for a lot of demanding tasks.
-10. Open your favourite browser and navigate to [`http://localhost:3000`](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) (or account set up using [environmental variables](Environmental-variables)) to login, or sign up for a new account.
+#### 1. Clone SciNote Git repository onto your development machine
 
-If you need to run server in production please check [this section](Production-mode).
+```
+git clone https://github.com/biosistemika/scinote-web.git
+```
 
-## OS-specific Install Instructions
+#### 2. Configure the server
 
-### Debian
+To setup the basic configuration of SciNote server, create a file `config/application.yml` in the root SciNote directory.
 
-1. Install Docker and add user `1000` to the docker group as described [here](https://docs.docker.com/engine/installation/linux/debian/).
-2. Install Docker Compose as described [here](https://docs.docker.com/compose/install/).
-3. Follow [Quick Start Guide](#user-content-quick-start) above as user `1000`.
+Populate it with mandatory environmental variables, as described in the [environmental variables section](Environmental-variables).
 
-### Mac OS X
+> The configuration file is used to store the configuration [environmental variables](https://en.wikipedia.org/wiki/Environment_variable) in [YAML](https://en.wikipedia.org/wiki/YAML) format - basically, it acts as a simple key-value store for variables, which are loaded into the process environment at a run-time.
 
-1. Install command line developer tools (there are many resources online, like [this](http://osxdaily.com/2014/02/12/install-command-line-tools-mac-os-x/)).
-2. Install Docker Toolbox as described [here](https://docs.docker.com/mac/step_one/).
-3. Inside CLI, run `git clone https://github.com/biosistemika/scinote-web.git`.
-4. Run Docker Quickstart Terminal (also described [here](https://docs.docker.com/mac/step_one/)).
-5. Inside this terminal, navigate to cloned Git folder.
-6. Follow the [Quick Start Guide](#user-content-quick-start) above.
-7. When opening SciNote in browser, instead of navigating to `localhost:3000`, navigate to `<docker-machine-ip>:3000` (you can get the docker machine IP by running command `docker-machine ip default`).
+#### 3. Build the local Docker images
 
-### Windows XP, Vista, 7, 8
+In SciNote root folder, run the following command:
 
-There is currently no good way to deploy SciNote onto older Windows operating systems. You can run SciNote inside [Docker Machine](https://docs.docker.com/machine/overview/) - the trouble is that Docker Machine is basically a lightweight Linux [VirtualBox](www.virtualbox.org) VM inside which Docker runs, and is very slow (due to nested virtualization), as well as having problems with file system mounting.
+```
+make docker
+```
 
-### Windows 10
+This command will build the neccesary SciNote Docker image locally.
 
-On Windows 10, you can use [Docker for Windows](https://docs.docker.com/docker-for-windows/) - this will install Docker inside a Hyper-V container, which is much faster than Docker Machine. We still suggest to ramp-up the VM's memory to at least 4GB though (right click Docker icon in Windows taskbar -> `Settings...` -> `Advanced`).
+> This process can take a while, since the Ruby image needs to be pulled from the Internet.
 
-1. Install latest version of [Docker for Windows](https://docs.docker.com/docker-for-windows/).
-2. Check version of docker-compose by running `docker-compose -v` from command prompt. It needs to be at least version `1.9.0` for SciNote docker-compose scripts to work. If you have an older version of docker-compose, download newer version for Windows from [releases repository](https://github.com/docker/compose/releases), and overwrite the `.exe` file of current docker-compose (it should be located in `<docker-install-dir>/Docker/resources/bin` directory).
-3. Follow the [Quick Start Guide](#user-content-quick-start) above.
+After this is done, run the following command when inside the SciNote root folder:
 
-> **Important!** As of right now, SciNote does not provide any Windows `make` script (Linux `make` command will not work on Windows), therefore you need to call docker-compose commands directly. See [Makefile](https://github.com/biosistemika/scinote-web/blob/master/Makefile) to inspect which docker-compose calls `make` commands execute.
+```
+make run
+```
 
-## Docker structure
+This command is generally used to start the SciNote server, but at this specific timepoint it is used to build the PostgreSQL Docker image locally. Once the SciNote server starts (it is not yet functional), you should see something similar to this in the console output:
 
-**For SciNote versions 1.10.0 and later**
+```
+[1] * Preloading application
+[1] * Listening on tcp://0.0.0.0:3000
+[1] Use Ctrl-C to stop
+[1] - Worker 0 (pid: xx) booted, phase: 0
+[1] - Worker 1 (pid: yy) booted, phase: 0
+```
 
-When starting SciNote application in development mode it runs in a Docker container called `scinote_web_development`, which uses volume `scinote_development_files` for storing uploaded files and `scinote_development_bundler` for storing program dependencies. The database runs in a separate container, called `scinote_db_development`. This database container makes use of a persistent volume called `scinote_development_postgres` for storing database files.
+Press `Ctrl + C` to shutdown the server.
 
-**For SciNote versions prior to 1.10.0**
-The main SciNote application runs in a Docker container called `web`. The database runs in a separate container, called `db`. This database container makes use of a special, persistent container called `dbdata`.
+#### 4. Initialize the database
 
-For running application in production please check this [section](Production-mode).
+To enter the SciNote container, run the following command when inside the SciNote root folder:
+
+```
+make cli
+```
+
+Once inside the container, run the following sequence of commands:
+
+```
+rails db:drop
+rails db:create
+rails db:migrate
+rails db:seed
+```
+
+This sequence of commands will drop the database, create it, migrate the data schema, and seed the initial data into the PostgreSQL database.
+
+#### 5. Load the front-end dependencies
+
+While still inside the container, run the following 2 commands:
+
+```
+yarn
+rails webpacker:compile
+```
+
+This will load & bundle the front-end dependencies (JavaScript, CSS assets).
+
+> If `yarn` command doesn't work, try `npm install`.
+
+Exit the Docker container by typing `exit`.
+
+#### 6. Start the server
+
+To finally start the SciNote server, run the following command from the SciNote root folder:
+
+```
+make run
+```
+
+This command will start the SciNote server (web workers), and print the output to the terminal. Wait until the server starts listening on port `3000`.
+
+To also start the background worker process, you should navigate to SciNote root folder in another terminal window, and run the following command:
+
+```
+make worker
+```
+The background worker process is used by SciNote for a lot of demanding tasks.
+
+That's it! Open your favourite browser and navigate to [`http://localhost:3000`](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) (or different admin credentials set up using [environmental variables](Environmental-variables)) to login, or sign up for a new account.
+
+## Docker containers
+
+SciNote server in development mode uses the following Docker containers:
+
+1. `scinote_development_postgres` **(persistent)** hosts all database engine files, and is placed by default into `/var/lib/docker/volumes` folder on the host system;
+2. `scinote_development_files` **(persistent)** stores all generated & uploaded files when SciNote is configured to use local filesystem for storage (`PAPERCLIP_STORAGE` is set to `'filesystem'`); it is mapped to the `public/system` folder within the SciNote root folder;
+3. `scinote_db_development` (non-persistent) hosts the database engine process;
+4. Job worker container (non-persistent) hosts the background worker process;
+5. `scinote_web_development` (non-persistent) hosts the web application process.
+
+> These Docker containers were introduced to SciNote in version 1.10.0; previous versions had a different containers set.
