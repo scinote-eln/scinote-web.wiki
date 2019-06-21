@@ -5,13 +5,12 @@
 * [Quick start](#user-content-quick-start)
 * [OS-specific Install Instructions](#user-content-os-specific-install-instructions)
 * [Docker structure](#user-content-docker-structure)
-* [`make ` commands](#user-content-make-commands)
 
 ---
 
 ## Introduction
 
-SciNote is developed in [Ruby on Rails](http://rubyonrails.org/). It also makes use of [Docker](https://www.docker.com/) technology, so the easiest way to run it is inside Docker containers.
+Before setting up SciNote server, it is advised to
 
 ## Prerequisites
 
@@ -79,22 +78,3 @@ When starting SciNote application in development mode it runs in a Docker contai
 The main SciNote application runs in a Docker container called `web`. The database runs in a separate container, called `db`. This database container makes use of a special, persistent container called `dbdata`.
 
 For running application in production please check this [section](Production-mode).
-
-## `make` commands
-
-Call `make` commands to build Docker images and build Rails environment, including database.
-
-Following commands are available:
-
-| Command        | Description                                                                                     |
-|----------------|-------------------------------------------------------------------------------------------------|
-| `make docker`  | Downloads the Docker image and build Gems. This should be called whenever `Gemfile` is changed. |
-| `make db-cli`  | Runs a `/bin/bash` inside the `db` container.                                                   |
-| `make run`     | Runs the `db` container & starts the Rails server in `web` container.                           |
-| `make start`   | Runs the `db` container & starts the Rails server in `web` container in background.             |
-| `make stop`    | Stops the `db` & `web` containers.                                                              |
-| `make worker`  | Runs the `rails jobs:work` (worker process) in `web` container.                                  |
-| `make cli`     | Runs a `/bin/bash` inside the `web` container.                                                  |
-| `make tests`   | Execute all Rails tests.                                                                        |
-| `make console` | Enters the Rails console in `web` container.                                                    |
-| `make export`  | Zips the head of this Git repository into a `.tar.gz` file.                                     |
