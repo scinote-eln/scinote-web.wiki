@@ -1,5 +1,7 @@
 ## How to deploy SciNote onto Heroku
 
+<!--- TODO: This needs to be revisited, and this could maybe be packaged as a sub-section to Production mode. -->
+
 Before deploying to Heroku, install heroku client as describe on offical website. To use existing heroku application, add new git remote repository.
 
 ```

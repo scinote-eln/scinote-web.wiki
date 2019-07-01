@@ -2,6 +2,8 @@ SciNote reads configuration parameters from system environment parameters. On pr
 
 Below is an example `application.yml` file, which should get the server running; for full reference, check the dedicated section below to see all available variables.
 
+<!--- TODO: Maybe the whole below example YAML can go out, if we can generate it using a Makefile command. -->
+
 ```yml
 # Secrets
 SECRET_KEY_BASE: "<<secret_key_base>>"
@@ -85,7 +87,7 @@ The following section describes all available environmental variables for SciNot
 | ENABLE_EMAIL_CONFIRMATIONS | No | Whether to require users to confirm the following actions: signing-up, signing-up after being invited, and changing their e-mail. Defaults to `true` on `development` and `production` environments, and to `false` on `test` environment. |
 | **Initial admin user** | | |
 | ADMIN_NAME | No | If using seeding (`rails db:seed`), the initial admin user's username. Defaults to `'Admin'`. |
-| ADMIN_EMAIL | No | If using seeding (`rails db:seed`), the initial admin user's email. Defaults to `'admin@scinote.net'`. | 
+| ADMIN_EMAIL | No | If using seeding (`rails db:seed`), the initial admin user's email. Defaults to `'admin@scinote.net'`. |
 | ADMIN_PASSWORD | No | If using seeding (`rails db:seed`), the initial admin user's password. Defaults to `'inHisHouseAtRlyehDeadCthulhuWaitsDreaming'`. |
 | **reCaptcha** | | |
 | ENABLE_RECAPTCHA | No | Whether to enable [Google reCaptcha](https://www.google.com/recaptcha/) on sign-up and confirm invitation pages. Defaults to `false`. |

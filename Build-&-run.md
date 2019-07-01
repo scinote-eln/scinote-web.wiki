@@ -30,6 +30,8 @@ git clone https://github.com/biosistemika/scinote-web.git
 
 #### 2. Configure the server
 
+<!--- TODO: This could be automated in a scope of a single Make command, similarily as for production. -->
+
 To setup the basic configuration of SciNote server, create a file `config/application.yml` in the root SciNote directory.
 
 Populate it with mandatory environmental variables, as described in the [environmental variables section](Environmental-variables).
@@ -37,6 +39,8 @@ Populate it with mandatory environmental variables, as described in the [environ
 > The configuration file is used to store the configuration [environmental variables](https://en.wikipedia.org/wiki/Environment_variable) in [YAML](https://en.wikipedia.org/wiki/YAML) format - basically, it acts as a simple key-value store for variables, which are loaded into the process environment at a run-time.
 
 #### 3. Build the local Docker images
+
+<!--- TODO: We should make a single - or multiple commands - that relate only to setting up everything neccesary, so you don't have to run all these things manually in a hacky way as it's currently done! -->
 
 In SciNote root folder, run the following command:
 
@@ -68,6 +72,8 @@ Press `Ctrl + C` to shutdown the server.
 
 #### 4. Initialize the database
 
+<!--- TODO: This could also be automated by a single command. -->
+
 To enter the SciNote container, run the following command when inside the SciNote root folder:
 
 ```
@@ -86,6 +92,8 @@ rails db:seed
 This sequence of commands will drop the database, create it, migrate the data schema, and seed the initial data into the PostgreSQL database.
 
 #### 5. Load the front-end dependencies
+
+<!--- TODO: THIS Could be automated AS WELL! -->
 
 While still inside the container, run the following 2 commands:
 
@@ -120,6 +128,8 @@ The background worker process is used by SciNote for a lot of demanding tasks.
 That's it! Open your favourite browser and navigate to [`http://localhost:3000`](http://localhost:3000/). Use the seeded administrator account from [seeds.rb](https://github.com/biosistemika/scinote-web/blob/master/db/seeds.rb) (or different admin credentials set up using [environmental variables](Environmental-variables)) to login, or sign up for a new account.
 
 ## Docker containers
+
+<!--- TODO: This needs to be updated, I'm not sure it's still the case. And the Docker image & container names need to be standardized to support similar naming with prefix/suffix (for e.g. development/production), and possibly also related to the root folder path, so you can run multiple SciNotes in same environment on the same machine. -->
 
 SciNote server in development mode uses the following Docker containers:
 

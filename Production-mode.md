@@ -1,5 +1,7 @@
 ### Table of Contents
 
+<!--- TODO: Rewrite this section to read more clearly and sequentially. Possibly also related to Make commands overhaul'. -->
+
 * [Introduction](#user-content-introduction)
 * [Prerequisites](#user-content-prerequisites)
 * [Running server in production mode](#user-content-running-server-in-production-mode)
@@ -83,7 +85,7 @@ Production SciNote server is using the following containers to operate:
   * `scinote_jobs_production` hosts the background worker process;
   * `scinote_web_production` hosts the web application process.
 
-All persistent volumes will be kept safe in case you delete your Docker containers. 
+All persistent volumes will be kept safe in case you delete your Docker containers.
 
 > **WARNING!** Running `docker rm` with `-v` flag, however, will also delete these volumes (same thing happens if you run `docker-compose down` with `-v` flag).
 

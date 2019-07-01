@@ -1,3 +1,5 @@
+<!--- TODO: Revisit this section, probably kick out the Open source Atlassian/Jira references. -->
+
 We'd love to hear your feedback. *SciNote* was developed with the aim to be a collaborative open-source project, so please open new issues describing any bugs, feature requests or suggestions that you have.
 
 > **DISCLAIMER: We firmly believe that our vision for the future of SciNote is the right one, therefore we reserve the right to accept OR reject any reported bugs and opened pull requests.**
@@ -39,6 +41,8 @@ In order to accept your pull request, we need you to submit a CLA. You only need
 [Complete your CLA here](https://www.clahub.com/agreements/biosistemika/scinote-web)
 
 ## Code style
+
+<!--- TODO: This is old now, probably it should go out. -->
 
 We keep SciNote's codebase consistent by using various code styling conventions. We want to keep this practice in the future, therefore all contributions should follow the below code styling rules provided by various linter configuration files:
 

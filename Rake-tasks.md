@@ -1,5 +1,7 @@
 ### Delayed jobs
 
+<!--- TODO: Revisit this section, add/update/remove jobs, and maybe add some introduction, etc. -->
+
 SciNote uses [delayed jobs](https://github.com/tobi/delayed_job) library to do background processing, mostly for the following tasks:
 * Sending emails,
 * Extracting text from uploaded files (*full-text* search),
