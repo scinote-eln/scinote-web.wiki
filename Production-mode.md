@@ -1,6 +1,7 @@
 ### Table of Contents
 
 <!--- TODO: Rewrite this section to read more clearly and sequentially. Possibly also related to Make commands overhaul'. -->
+<!--- TODO: Also add the TLS/SSL details (which headers need to be passed, RAILS_FORCE_SSL=1, etc., here). -->
 
 * [Introduction](#user-content-introduction)
 * [Prerequisites](#user-content-prerequisites)
