@@ -37,6 +37,7 @@ Production mode SciNote server requires that the environment variables are speci
 
 * format of entries in `production.env` file is different: use `KEY=VALUE` format;
 * `DATABASE_URL=postgresql://postgres@db/scinote_production` should be set without quotation marks.
+* `MAIL_FROM=my.email@mail.com`, `MAIL_REPLYTO=my.email@mail.com` might also have to be set without quotation marks.
 
 The `DATABASE_URL` variable is used to configure database connection and by default it contains credentials to connect to the PostgreSQL database inside `db` container; if using some other database not inside default SciNote Docker container, or if password for default database user is changed, this variable should be updated accordingly.
 
