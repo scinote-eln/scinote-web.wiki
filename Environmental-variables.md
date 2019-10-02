@@ -78,6 +78,29 @@ The following section describes all available environmental variables for SciNot
 | SMTP_AUTH_METHOD           | no       | SMTP auth method to use, 'plain' is default value. MS Exchange might need 'login' auth method.|
 | MAIL_SERVER_URL         | Yes       | The root URL address of the actual SciNote server. This is used in sent emails to redirect user to the correct SciNote server URL. Defaults to `localhost`. |
 
+#### Specific SMTP settings
+
+##### Office365
+
+If [Office365](https://www.office.com/) is used as an SMTP provider (one of specific packages needs to be used, not all Office365 accounts support this feature), the following configuration need to be used for SMTP settings:
+
+```yml
+# MAIL_FROM and MAIL_REPLYTO must be same as SMTP_USERNAME!
+
+# If using environmental file (e.g. production.env file for production environment),
+# MAIL_FROM and MAIL_REPLYTO must be specified without quotation marks,
+# e.g. : MAIL_FROM=your_microsoft_username@domain.com
+
+MAIL_FROM: "<<your_microsoft_username@domain.com>>"
+MAIL_REPLYTO: "<<your_microsoft_username@domain.com>>"
+
+SMTP_ADDRESS: "smtp.office365.com"
+SMTP_PORT: "587"
+SMTP_USERNAME: "<<your_microsoft_username@domain.com>>"
+SMTP_PASSWORD: "<<your_microsoft_password>>"
+SMTP_AUTH_METHOD: "login"
+```
+
 ### Sign-up process
 
 | Variable                | Mandatory | Description |
