@@ -25,7 +25,7 @@ _Assuming the prerequisites are met_, the following are the minimal steps necces
 #### 1. Clone SciNote Git repository onto your development machine
 
 ```
-git clone https://github.com/biosistemika/scinote-web.git
+git clone https://github.com/scinote-eln/scinote-web.git
 ```
 
 #### 2. Configure the server
